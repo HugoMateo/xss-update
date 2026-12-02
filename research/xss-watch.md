@@ -28,6 +28,56 @@ source: URL
 
 
 
+## 2026-12-02 — avis Rails et Symfony
+
+### 2026-11-02 — Rails HTML Sanitizer — isolation des politiques
+
+```yaml
+date_publication: 2026-11-02
+date_veille: 2026-12-02
+famille: sanitizer
+contexte: "Isolation des configurations de filtrage dans les applications multithread."
+produit: "rails-html-sanitizer < 1.7.2 ; corrigé en 1.7.2"
+navigateurs: []
+identifiants: [CVE-2026-128069, GHSA-h7wh-q2qr-458c]
+statut: nouveau
+source: https://github.com/advisories/GHSA-h7wh-q2qr-458c
+```
+
+**Plateforme / origine.** Avis mainteneur Rails ; signalement HackerOne par hiumee.
+
+**Mécanisme et préconditions.** État de filtrage partagé entre appels concurrents utilisant des politiques distinctes.
+
+**Intérêt pour le corpus.** Vérifier l’isolation des configurations par tests unitaires avec données textuelles ordinaires et contrôle de version. Tests non exécutés.
+
+**Source primaire.** https://github.com/advisories/GHSA-h7wh-q2qr-458c
+
+### 2026-11-24 — Symfony UX Icons — correctifs complémentaires
+
+```yaml
+date_publication: 2026-11-24
+date_veille: 2026-12-02
+famille: svg
+contexte: "Intégrité de la sanitisation des icônes SVG intégrées."
+produit: "2.17.0 à 2.36.2 et 3.0 à 3.8.0 selon CVE ; corrigé en 2.36.3 et 3.8.1"
+navigateurs: []
+identifiants: [CVE-2026-133775, CVE-2026-133776]
+statut: nouveau
+source: https://symfony.com/blog/cve-2026-133775-xss-in-symfony-ux-icons-via-scripts-nested-in-svg-style-elements-incomplete-fix-for-cve-2026-55877
+```
+
+**Plateforme / origine.** Avis mainteneur Symfony du 24 novembre.
+
+**Mécanisme et préconditions.** Correctifs incomplets de CVE-2026-55877 concernant le filtrage et la sérialisation des icônes provenant de sources non fiables.
+
+**Intérêt pour le corpus.** Contrôler la version et vérifier que les icônes ordinaires conservent leur rendu après mise à jour ; auditer les sources d’icônes. Tests non exécutés.
+
+**Source primaire.** https://symfony.com/blog/cve-2026-133775-xss-in-symfony-ux-icons-via-scripts-nested-in-svg-style-elements-incomplete-fix-for-cve-2026-55877
+
+**Second avis primaire.** https://symfony.com/blog/cve-2026-133776-xss-in-symfony-ux-icons-via-text-that-sanitized-icons-contain-unescaped-incomplete-fix-for-cve-2026-55877
+
+---
+
 ## 2026-12-02 — avis Corteza
 
 ### 2026-10-19 — Corteza — intégrité de la sanitisation
@@ -981,6 +1031,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-02** — Ajout des avis Rails et Symfony : isolation des politiques de filtrage et correctifs SVG ; contrôles défensifs non exécutés.
 
 - **2026-12-02** — Ajout de GHSA-j8cx-q7xw-8r7f ; contrôle défensif du rendu, source primaire, test non exécuté.
 
