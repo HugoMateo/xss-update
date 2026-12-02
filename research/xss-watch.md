@@ -28,6 +28,34 @@ source: URL
 
 
 
+## 2026-12-02 — avis Corteza
+
+### 2026-10-19 — Corteza — intégrité de la sanitisation
+
+```yaml
+date_publication: 2026-10-19
+date_veille: 2026-12-02
+famille: stored-xss
+contexte: "Rendu des titres du calendrier Compose après traitement des données persistées."
+produit: "Corteza >= 2022.3.0, < 2026.9.0 ; corrigé en 2026.9.0"
+navigateurs: []
+identifiants: [GHSA-j8cx-q7xw-8r7f]
+statut: nouveau
+source: https://github.com/cortezaproject/corteza/security/advisories/GHSA-j8cx-q7xw-8r7f
+```
+
+**Plateforme / origine.** Avis de sécurité du projet Corteza.
+
+**Mécanisme et préconditions.** Défaut de préservation des garanties de sanitisation lors du traitement des données riches ; concerne les utilisateurs autorisés à créer des enregistrements affichés dans un calendrier.
+
+**Test de régression non destructif.** Vérifier avec des textes fictifs que les titres restent du texte et que le rendu ne crée aucun élément inattendu.
+
+**Intérêt pour le corpus.** Vérifier les garanties de sécurité de bout en bout, de la persistance au rendu. Test non exécuté.
+
+**Source primaire.** https://github.com/cortezaproject/corteza/security/advisories/GHSA-j8cx-q7xw-8r7f
+
+---
+
 ## 2026-10-16 — advisories Filament, IBM et correctifs MathLive
 
 ### 2026-10-14 — Filament — nom de tenant dans l'infobulle — GHSA-9f9v-vm6w-3wx6
@@ -953,6 +981,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-02** — Ajout de GHSA-j8cx-q7xw-8r7f ; contrôle défensif du rendu, source primaire, test non exécuté.
 
 - **2026-10-16** — Ajout de 5 références vérifiées : GHSA-9f9v-vm6w-3wx6, GHSA-q2ph-j76w-c7qx, GHSA-9g92-9qj5-cqjc, CVE-2026-14990, MathLive 0.111.1 2026-10-09 ; mécanismes et préconditions, tests inertes et sources primaires.
 
