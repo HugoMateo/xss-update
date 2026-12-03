@@ -28,6 +28,32 @@ source: URL
 
 
 
+## 2026-12-03 — avis Gitea
+
+### 2026-11-15 — Gitea — intégrité des aperçus de références
+
+```yaml
+date_publication: 2026-11-15
+date_veille: 2026-12-03
+famille: stored-xss
+contexte: "Rendu secondaire des aperçus de références et validation de la provenance des données."
+produit: "Gitea ; version corrective 28.4.0 selon l'avis mainteneur ; plage affectée publiée inhabituelle, à confirmer."
+navigateurs: []
+identifiants: [GHSA-wmr3-xg9x-vc55]
+statut: nouveau
+source: https://github.com/go-gitea/gitea/security/advisories/GHSA-wmr3-xg9x-vc55
+```
+
+**Plateforme / origine.** Avis mainteneur GitHub publié par bircni le 15 novembre.
+
+**Mécanisme et préconditions.** Confusion de provenance des données utilisées par un aperçu de référence dans une interface authentifiée ; perte des garanties de rendu sûr.
+
+**Intérêt pour le corpus.** Vérifier localement, avec des objets fictifs et des textes ordinaires, que les aperçus utilisent exclusivement les données attendues et préservent leur caractère textuel. Contrôles non exécutés ; aucun navigateur particulier indiqué.
+
+**Source primaire.** https://github.com/go-gitea/gitea/security/advisories/GHSA-wmr3-xg9x-vc55
+
+---
+
 ## 2026-12-03 — avis SunEditor
 
 ### 2026-10-23 — SunEditor — cohérence du rendu des titres
@@ -1059,6 +1085,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-03** — Ajout de GHSA-wmr3-xg9x-vc55 (Gitea) : provenance et rendu sûr des aperçus de références ; version corrective déclarée par le mainteneur, plage affectée à confirmer.
 
 - **2026-12-03** — Ajout de CVE-2026-124493 / GHSA-h9pq-57qf-vvfh : cohérence du rendu des titres SunEditor ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
