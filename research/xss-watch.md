@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-03 — recherche PortSwigger et avis Rails
+
+### 2026-12-02 — PortSwigger — HyperText Mischief Language
+
+- **Famille :** `sanitizer`, `parser-differential`, `mxss`
+- **Contexte :** étude comparative de quinze bibliothèques de filtrage HTML.
+- **Produit :** plusieurs bibliothèques ; versions et correctifs non établis ici.
+- **Navigateurs :** Safari pour certains écarts rapportés ; matrice complète non vérifiée.
+- **Identifiants :** publication de recherche, aucun CVE attribué ici.
+- **Plateforme / source d'origine :** PortSwigger Research, Gareth Heyes, 2 décembre 2026.
+- **Description non destructive :** l'étude met en évidence des divergences de représentation entre filtres et navigateurs, notamment dans le traitement des caractères, des commentaires et des nouvelles fonctionnalités HTML.
+- **Intérêt corpus :** comparer la structure DOM attendue à celle obtenue avec des documents fictifs inertes ; vérifier la stabilité du rendu et l'isolation du contenu non fiable. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://portswigger.net/research/hypertext-mischief-language ; https://portswigger.net/research
+
+### 2026-11-04 — Rails Action View — sûreté contextuelle de strip_tags
+
+- **Famille :** `sanitizer`, `contextual-escaping`
+- **Contexte :** distinction entre contenu textuel et valeur d'attribut HTML.
+- **Produit :** actionview >= 8.1 et < 8.1.4.1 ; < 8.0.5.2 selon l'avis ; correctifs 8.1.4.1 et 8.0.5.2.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-126070 / GHSA-rq8q-p985-fjq7.
+- **Plateforme / source d'origine :** avis Rails, signalement HackerOne lucasluitjes.
+- **Description non destructive :** le statut de sûreté du texte filtré ne garantit pas sa sûreté dans tous les contextes de rendu.
+- **Intérêt corpus :** vérifier sur les versions corrigées que les chaînes ordinaires contenant de la ponctuation restent textuelles et que les attributs attendus sont conservés. Distinct de l'isolation concurrente déjà recensée. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/rails/rails/security/advisories/GHSA-rq8q-p985-fjq7
+
+---
+
 ## 2026-12-03 — avis Gitea
 
 ### 2026-11-15 — Gitea — intégrité des aperçus de références
@@ -1085,6 +1115,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-03** — Ajout de HyperText Mischief Language (PortSwigger) et CVE-2026-126070 (Rails Action View) : contrôles défensifs de stabilité du rendu et d'échappement contextuel ; tests non exécutés.
 
 - **2026-12-03** — Ajout de GHSA-wmr3-xg9x-vc55 (Gitea) : provenance et rendu sûr des aperçus de références ; version corrective déclarée par le mainteneur, plage affectée à confirmer.
 
