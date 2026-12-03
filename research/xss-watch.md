@@ -28,6 +28,34 @@ source: URL
 
 
 
+## 2026-12-03 — avis SunEditor
+
+### 2026-10-23 — SunEditor — cohérence du rendu des titres
+
+```yaml
+date_publication: 2026-10-23
+date_veille: 2026-12-03
+famille: stored-xss
+contexte: "Préservation du caractère textuel des titres lors de l’initialisation de la navigation documentaire."
+produit: "SunEditor <= 3.3.1 selon le mainteneur ; corrigé en 3.4.0"
+navigateurs: []
+identifiants: [CVE-2026-124493, GHSA-h9pq-57qf-vvfh, GHSA-pxmj-79fq-gv83]
+statut: nouveau
+source: https://github.com/JiHong88/suneditor/security/advisories/GHSA-h9pq-57qf-vvfh
+```
+
+**Plateforme / origine.** Avis mainteneur GitHub du 23 octobre, signalement iElloc ; indexation CVE le 8 novembre.
+
+**Mécanisme et préconditions.** Perte des garanties de traitement textuel lors du rendu secondaire des titres dans le mode documentaire. Distinct du défaut du plugin Embed déjà recensé.
+
+**Intérêt pour le corpus.** Vérifier en environnement local corrigé que les titres fictifs contenant des caractères de ponctuation restent du texte, que le rendu initial et les mises à jour sont cohérents et que la structure DOM attendue est conservée. Aucun contenu actif ni test exécuté. Navigateurs non précisés par les sources.
+
+**Source primaire.** https://github.com/JiHong88/suneditor/security/advisories/GHSA-h9pq-57qf-vvfh
+
+**Recoupement.** https://github.com/advisories/GHSA-pxmj-79fq-gv83 (avis indexé non revu, renvoyant à l’avis mainteneur).
+
+---
+
 ## 2026-12-02 — avis Rails et Symfony
 
 ### 2026-11-02 — Rails HTML Sanitizer — isolation des politiques
@@ -1031,6 +1059,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-03** — Ajout de CVE-2026-124493 / GHSA-h9pq-57qf-vvfh : cohérence du rendu des titres SunEditor ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
 - **2026-12-02** — Ajout des avis Rails et Symfony : isolation des politiques de filtrage et correctifs SVG ; contrôles défensifs non exécutés.
 
