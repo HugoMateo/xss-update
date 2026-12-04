@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-04 — avis Vue I18n
+
+### 2026-11-12 — Vue I18n — intégrité du rendu des traductions HTML
+
+- **Famille :** `sanitizer`, `parser-differential`, `dom-xss`
+- **Contexte :** cohérence entre filtrage des traductions et rendu HTML côté client ou serveur.
+- **Produit :** Vue I18n 9.14.5, 10.0.8, 11.1.10 à < 11.4.19 et 12.0.0-alpha.4 à < 12.0.0-alpha.10 ; correctifs de ces deux avis : 11.4.19 et 12.0.0-alpha.10.
+- **Navigateurs :** Chrome mentionné pour le premier avis ; pas de matrice complète publiée dans les éléments vérifiés.
+- **Identifiants :** CVE-2026-144407 / GHSA-7356-3q55-jvxm ; CVE-2026-144408 / GHSA-9qc3-h48f-7h96.
+- **Plateforme / source d'origine :** avis mainteneur intlify du 12 novembre 2026 ; publication CVE le 3 décembre 2026.
+- **Description non destructive :** deux défauts apparentés de cohérence entre le filtrage des traductions et leur interprétation HTML ; le second concerne spécifiquement le rendu serveur.
+- **Intérêt corpus :** sur une version corrigée, comparer le rendu de traductions fictives inertes côté client et serveur, vérifier la conservation du texte et de la structure attendue, et privilégier le rendu textuel des traductions non fiables. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/intlify/vue-i18n/security/advisories/GHSA-7356-3q55-jvxm ; https://github.com/intlify/vue-i18n/security/advisories/GHSA-9qc3-h48f-7h96 ; https://www.cve.org/CVERecord?id=CVE-2026-144407 ; https://www.cve.org/CVERecord?id=CVE-2026-144408
+
+---
+
 ## 2026-12-04 — avis DOMPurify
 
 ### 2026-11-23 — DOMPurify — stabilité de la protection des templates
@@ -1132,6 +1149,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-04** — Ajout groupé de CVE-2026-144407 et CVE-2026-144408 (Vue I18n) : intégrité du rendu des traductions HTML ; avis mainteneurs recoupés, contrôles non exécutés.
 
 - **2026-12-04** — Ajout de CVE-2026-144292 / GHSA-hrxw-jjj6-2g2j : stabilité de la protection des templates DOMPurify ; avis primaire recoupé, contrôle défensif non exécuté.
 
