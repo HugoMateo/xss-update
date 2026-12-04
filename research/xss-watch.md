@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-04 — avis DOMPurify
+
+### 2026-11-23 — DOMPurify — stabilité de la protection des templates
+
+- **Famille :** `sanitizer`, `parser-differential`, `template-safety`
+- **Contexte :** conservation des garanties de sûreté lors du rendu ultérieur d'un contenu filtré.
+- **Produit :** DOMPurify < 3.5.0 ; correctif 3.5.0.
+- **Navigateurs :** Chromium 156, Firefox 157 et WebKit 27.2 selon le mainteneur.
+- **Identifiants :** CVE-2026-144292 / GHSA-hrxw-jjj6-2g2j.
+- **Plateforme / source d'origine :** avis GitHub cure53 du 23 novembre 2026 ; CVE publié le 3 décembre 2026.
+- **Description non destructive :** la garantie de sûreté des templates peut ne pas être conservée lors d'une transformation ultérieure du document filtré.
+- **Intérêt corpus :** vérifier sur la version corrigée la stabilité du rendu de documents fictifs inertes et l'isolation des données non fiables vis-à-vis du moteur de templates. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j ; https://www.tenable.com/cve/CVE-2026-144292
+
+---
+
 ## 2026-12-03 — recherche PortSwigger et avis Rails
 
 ### 2026-12-02 — PortSwigger — HyperText Mischief Language
@@ -1115,6 +1132,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-04** — Ajout de CVE-2026-144292 / GHSA-hrxw-jjj6-2g2j : stabilité de la protection des templates DOMPurify ; avis primaire recoupé, contrôle défensif non exécuté.
 
 - **2026-12-03** — Ajout de HyperText Mischief Language (PortSwigger) et CVE-2026-126070 (Rails Action View) : contrôles défensifs de stabilité du rendu et d'échappement contextuel ; tests non exécutés.
 
