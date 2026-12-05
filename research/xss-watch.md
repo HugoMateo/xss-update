@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-05 — avis OPNsense
+
+### 2026-12-03 — OPNsense — intégrité du rendu des journaux en continu
+
+- **Famille :** `dom-xss`, `contextual-escaping`
+- **Contexte :** cohérence du traitement des données de journalisation entre réponses ordinaires et flux continus du tableau de bord.
+- **Produit :** OPNsense >= 24.7 et < 25.7.3 selon le CVE ; correctif 25.7.3 publié le 9 septembre 2025.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-144461.
+- **Plateforme / source d'origine :** AISLE Research, Stanislav Fort ; publication CVE le 3 décembre 2026, indexation NVD le 4 décembre.
+- **Description non destructive :** les garanties de traitement textuel des journaux n'étaient pas uniformes entre les chemins de restitution. Le journal des versions du mainteneur confirme la correction du traitement des flux des widgets.
+- **Intérêt corpus :** comparer sur une version corrigée le rendu de journaux fictifs inertes dans les vues ordinaires et continues ; vérifier la conservation du texte et de la structure attendue. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/opnsense/changelog/blob/master/community/25.7/25.7.3 ; https://www.cve.org/CVERecord?id=CVE-2026-144461 ; https://security-tracker.debian.org/tracker/CVE-2026-144461
+
+---
+
 ## 2026-12-04 — avis Vue I18n
 
 ### 2026-11-12 — Vue I18n — intégrité du rendu des traductions HTML
@@ -1149,6 +1166,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-05** — Ajout de CVE-2026-144461 (OPNsense) : cohérence du rendu des journaux en continu ; publication CVE récente, correctif historique confirmé par le mainteneur, contrôle défensif non exécuté.
 
 - **2026-12-04** — Ajout groupé de CVE-2026-144407 et CVE-2026-144408 (Vue I18n) : intégrité du rendu des traductions HTML ; avis mainteneurs recoupés, contrôles non exécutés.
 
