@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-05 — avis SiYuan
+
+### 2026-11-17 — SiYuan — cohérence des protections du rendu collaboratif
+
+- **Famille :** `stored-xss`, `dom-xss`
+- **Contexte :** intégrité du rendu lors de la synchronisation collaborative.
+- **Produit :** SiYuan ; versions 3.8.10 et 3.8.11-beta.1 concernées selon le mainteneur ; correctif 3.8.11.
+- **Navigateurs :** Chromium et Electron mentionnés dans l'avis ; autres moteurs non évalués.
+- **Identifiants :** CVE-2026-145078 / GHSA-62qw-cq6m-mrh6.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 17 novembre 2026 ; publication CVE le 4 décembre 2026.
+- **Description non destructive :** défaut de cohérence des protections entre le rendu initial et les mises à jour collaboratives ; risque de XSS stockée.
+- **Intérêt corpus :** vérifier sur la version corrigée que les politiques de rendu sûr restent uniformes lors des mises à jour collaboratives, avec des documents fictifs inertes et sans exécution de code.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/siyuan-note/siyuan/security/advisories/GHSA-62qw-cq6m-mrh6 ; https://secalerts.co/vulnerability/GHSA-62qw-cq6m-mrh6
+
+---
+
 ## 2026-12-05 — avis OPNsense
 
 ### 2026-12-03 — OPNsense — intégrité du rendu des journaux en continu
@@ -1166,6 +1183,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-05** — Ajout de CVE-2026-145078 / GHSA-62qw-cq6m-mrh6 (SiYuan) : cohérence des protections du rendu collaboratif ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
 - **2026-12-05** — Ajout de CVE-2026-144461 (OPNsense) : cohérence du rendu des journaux en continu ; publication CVE récente, correctif historique confirmé par le mainteneur, contrôle défensif non exécuté.
 
