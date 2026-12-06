@@ -30,6 +30,19 @@ source: URL
 
 ## 2026-12-05 — avis SiYuan
 
+### 2026-12-02 — Django — intégrité du rendu après troncature HTML
+
+- **Famille :** `xss`, `html-truncation`, `contextual-escaping`
+- **Contexte :** filtre de template `truncatechars_html` et méthode `Truncator.chars()` en mode HTML ; le bulletin signale un risque XSS dans un attribut HTML.
+- **Produit :** Django branches 5.2, 6.0 et 6.1 ; correctifs 5.2.20, 6.0.11 et 6.1.4.
+- **Navigateurs :** aucune divergence de moteur documentée.
+- **Identifiants :** CVE-2026-115868.
+- **Plateforme / source d'origine :** bulletin de sécurité Django du 2 décembre 2026 ; signalement JoeCyberTech.
+- **Description non destructive :** vérifier en environnement local que les valeurs textuelles inertes restent confinées au contexte de rendu prévu après troncature, sans script ni accès réseau.
+- **Intérêt corpus :** contrôle de régression de la cohérence de l'échappement contextuel après transformation de texte, complémentaire aux contrôles de sanitisation existants.
+- **Statut :** `à intégrer` ; contrôle non exécuté.
+- **Sources :** https://www.djangoproject.com/weblog/2026/dec/02/security-releases/ ; https://docs.djangoproject.com/en/dev/releases/5.2.20/ ; https://vulners.com/snyk/SNYK%3APYTHON-DJANGO-23325053
+
 ### 2026-11-17 — SiYuan — cohérence des protections du rendu collaboratif
 
 - **Famille :** `stored-xss`, `dom-xss`
@@ -1183,6 +1196,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-06** — Ajout de CVE-2026-115868 (Django) : intégrité du rendu après troncature HTML ; bulletin mainteneur recoupé, contrôle défensif non exécuté.
 
 - **2026-12-05** — Ajout de CVE-2026-145078 / GHSA-62qw-cq6m-mrh6 (SiYuan) : cohérence des protections du rendu collaboratif ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
