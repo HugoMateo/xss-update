@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-08 — avis Angular
+
+### 2026-12-03 — Angular — intégrité de la compilation des templates hybrides
+
+- **Famille :** `dom-xss`, `template-safety`, `lifecycle`
+- **Contexte :** séparation entre données textuelles et templates dans les applications hybrides Angular / AngularJS.
+- **Produit :** @angular/upgrade ; branches 20, 21 et 22 antérieures respectivement à 20.3.36, 21.2.27 et 22.3.2 ; versions <= 19.2.25 hors support selon le mainteneur.
+- **Navigateurs :** aucune divergence de moteur documentée.
+- **Identifiants :** GHSA-xv7p-c2jx-4fj7 ; correctif complémentaire de GHSA-ffj9-42qx-f38h.
+- **Plateforme / source d'origine :** avis mainteneur Angular sur GitHub, publié le 3 décembre 2026.
+- **Description non destructive :** le correctif initial ne préservait pas systématiquement la séparation entre texte dynamique et template statique au cours du cycle de vie des composants hybrides. Le correctif complémentaire renforce cette séparation. Les applications Angular non hybrides ne sont pas concernées selon le mainteneur.
+- **Intérêt corpus :** vérifier sur les versions corrigées la conservation littérale des textes fictifs et la cohérence du rendu des composants hybrides ; contrôler la version des dépendances. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/angular/angular/security/advisories/GHSA-xv7p-c2jx-4fj7 ; https://github.com/angular/angular/security/advisories
+
+---
+
 ## 2026-12-05 — avis SiYuan
 
 ### 2026-12-02 — Django — intégrité du rendu après troncature HTML
@@ -1196,6 +1213,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-08** — Ajout de GHSA-xv7p-c2jx-4fj7 (Angular) : intégrité de la compilation des templates hybrides, correctif complémentaire confirmé par le mainteneur ; contrôle défensif non exécuté.
 
 - **2026-12-06** — Ajout de CVE-2026-115868 (Django) : intégrité du rendu après troncature HTML ; bulletin mainteneur recoupé, contrôle défensif non exécuté.
 
