@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-14 — méthodologie de validation PortSwigger
+
+### 2026-12-11 — DOM Invader v3 — distinction entre flux de données et efficacité des protections
+
+- **Famille :** `dom-xss`, `defensive-validation`
+- **Contexte :** observation des flux de données côté client et des décisions de sécurité du navigateur.
+- **Produit :** DOM Invader v3, livré avec Burp 2026.12.2.
+- **Navigateurs :** navigateur intégré à Burp (Chromium) ; aucune comparaison inter-moteurs établie.
+- **Identifiants :** publication technique, aucun CVE associé.
+- **Plateforme / source d'origine :** PortSwigger Research, Gareth Heyes, 11 décembre 2026.
+- **Description non destructive :** la nouvelle version distingue les flux observés des résultats de validation et présente les effets des politiques CSP et Trusted Types, notamment les violations signalées par le navigateur.
+- **Intérêt corpus :** distinguer dans les résultats de régression la présence d'un flux, le respect des politiques de sécurité et la confirmation d'un défaut ; conserver les protections actives et utiliser exclusivement des données fictives inertes en environnement local. Apport méthodologique, pas un nouveau vecteur ni une validation expérimentale.
+- **Statut :** `à intégrer`
+- **Sources :** https://portswigger.net/research/dom-invader-v3
+
+---
+
 ## 2026-12-08 — avis Angular
 
 ### 2026-12-03 — Angular — intégrité de la compilation des templates hybrides
@@ -1213,6 +1230,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-14** — Ajout de DOM Invader v3 (PortSwigger) : distinction méthodologique entre flux observés et efficacité des protections CSP/Trusted Types ; source primaire, contrôle défensif non exécuté.
 
 - **2026-12-08** — Ajout de GHSA-xv7p-c2jx-4fj7 (Angular) : intégrité de la compilation des templates hybrides, correctif complémentaire confirmé par le mainteneur ; contrôle défensif non exécuté.
 
