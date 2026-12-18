@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-18 — recherche PortSwigger
+
+### 2026-12-17 — PortSwigger — intégrité des métadonnées HTTP et du rendu
+
+- **Famille :** `xss`, `defensive-validation`, `http-response-integrity`
+- **Contexte :** cohérence des garanties de sécurité entre transport HTTP, cache navigateur et interprétation du contenu.
+- **Produit :** navigateurs web et applications HTTP ; versions affectées et correctifs non établis ici.
+- **Navigateurs :** Chrome, Firefox et Safari étudiés par l'auteur ; comportements variables selon le moteur.
+- **Identifiants :** publication technique, aucun CVE identifié ici.
+- **Plateforme / source d'origine :** PortSwigger Research, Gareth Heyes, 17 décembre 2026.
+- **Description non destructive :** la recherche montre que l'intégrité des métadonnées de réponse est une condition de sécurité distincte de l'échappement du contenu applicatif.
+- **Intérêt corpus :** ajouter des assertions défensives sur la validation des métadonnées HTTP, la cohérence du type de contenu et l'isolation du cache, avec des réponses fictives inertes en laboratoire local ; aucun contenu actif ni test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://portswigger.net/research/response-header-injection
+
+---
+
 ## 2026-12-14 — méthodologie de validation PortSwigger
 
 ### 2026-12-11 — DOM Invader v3 — distinction entre flux de données et efficacité des protections
@@ -1230,6 +1247,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-18** — Ajout de la recherche PortSwigger du 17 décembre : intégrité des métadonnées HTTP et du rendu ; source primaire, contrôles défensifs non exécutés.
 
 - **2026-12-14** — Ajout de DOM Invader v3 (PortSwigger) : distinction méthodologique entre flux observés et efficacité des protections CSP/Trusted Types ; source primaire, contrôle défensif non exécuté.
 
