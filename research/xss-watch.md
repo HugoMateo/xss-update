@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-22 — avis Symfony
+
+### 2026-12-16 — Symfony UX Live Component — respect du type de contenu dans les vues d'erreur
+
+- **Famille :** `dom-xss`, `defensive-validation`, `content-type`
+- **Contexte :** cohérence entre les métadonnées des réponses HTTP et leur restitution dans les interfaces d'erreur.
+- **Produit :** symfony/ux-live-component >= 2.5.0 et < 2.36.5 ; >= 3.0.0 et < 3.9.1 ; correctifs 2.36.5 et 3.9.1.
+- **Navigateurs :** aucune divergence de moteur documentée.
+- **Identifiants :** CVE-2026-152734 / GHSA-vvm9-9738-r68q.
+- **Plateforme / source d'origine :** bulletin Symfony du 16 décembre 2026 ; signalement Anthropic OSS Scanner, correctif Nicolas Grekas.
+- **Description non destructive :** le mainteneur a corrigé une incohérence entre le type de contenu déclaré et le mode de restitution des réponses dans la vue d'erreur.
+- **Intérêt corpus :** sur les versions corrigées, vérifier avec des réponses fictives inertes que les représentations textuelles et JSON restent textuelles et que les politiques d'origine et de traitement des pièces jointes sont respectées. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://symfony.com/cve-2026-152734 ; https://www.cve.org/CVERecord?id=2026-152734 ; https://github.com/symfony/ux/security/advisories/GHSA-vvm9-9738-r68q
+
+---
+
 ## 2026-12-18 — recherche PortSwigger
 
 ### 2026-12-17 — PortSwigger — intégrité des métadonnées HTTP et du rendu
@@ -1247,6 +1264,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-22** — Ajout de CVE-2026-152734 / GHSA-vvm9-9738-r68q (Symfony UX Live Component) : cohérence du type de contenu dans les vues d'erreur ; bulletin mainteneur recoupé avec la fiche CVE, contrôle défensif non exécuté.
 
 - **2026-12-18** — Ajout de la recherche PortSwigger du 17 décembre : intégrité des métadonnées HTTP et du rendu ; source primaire, contrôles défensifs non exécutés.
 
