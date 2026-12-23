@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-23 — avis sanitize-html
+
+### 2026-11-11 — sanitize-html — cohérence du filtrage SVG animé
+
+- **Famille :** `svg`, `sanitizer`, `browser-differential`
+- **Contexte :** correctif complémentaire concernant les politiques de sanitisation autorisant les animations SVG ; configuration par défaut non affectée selon le bulletin.
+- **Produit :** sanitize-html < 2.18.2 selon la plage GHSA ; versions 2.18.0 et 2.18.1 examinées dans le rapport ; corrigé en 2.18.2.
+- **Navigateurs :** différence entre Chrome 156 et 137 rapportée par le chercheur ; autres moteurs non établis.
+- **Identifiants :** CVE-2026-145156 / GHSA-8g6g-w2rq-xcmc ; avis antérieur lié GHSA-374f-7chj-9948.
+- **Plateforme / source d'origine :** GitHub Security Advisory, publication initiale indiquée le 11 novembre 2026, actualisation et indexation OSV le 22 décembre 2026.
+- **Description non destructive :** le bulletin documente un défaut résiduel de la protection du rendu SVG animé dans certaines politiques personnalisées.
+- **Intérêt corpus :** sur la version corrigée, contrôler avec des documents SVG inertes que les politiques de rendu restent cohérentes pendant les animations et entre moteurs ; privilégier les assertions de conformité sans exécution de script. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-8g6g-w2rq-xcmc ; https://osv.dev/vulnerability/GHSA-8g6g-w2rq-xcmc
+
+---
+
 ## 2026-12-23 — recherche PortSwigger
 
 ### 2026-12-22 — PortSwigger — limites des hypothèses syntaxiques en JavaScript
@@ -1281,6 +1298,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-23** — Ajout de CVE-2026-145156 / GHSA-8g6g-w2rq-xcmc (sanitize-html) : cohérence du filtrage SVG animé ; dates initiale et d'indexation distinguées, contrôle défensif non exécuté.
 
 - **2026-12-23** — Ajout de la recherche PortSwigger du 22 décembre : limites des hypothèses syntaxiques en JavaScript ; source primaire, contrôle défensif non exécuté.
 
