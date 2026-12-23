@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-23 — recherche PortSwigger
+
+### 2026-12-22 — PortSwigger — limites des hypothèses syntaxiques en JavaScript
+
+- **Famille :** `xss`, `svg`, `defensive-validation`
+- **Contexte :** étude des limites des critères syntaxiques utilisés pour distinguer contenu textuel et contenu exécutable.
+- **Produit :** JavaScript et rendu HTML/SVG ; aucun produit vulnérable ni version corrective spécifique identifié.
+- **Navigateurs :** Chrome, validation rapportée par l'auteur ; version et compatibilité inter-moteurs non établies.
+- **Identifiants :** publication technique ; aucun CVE/GHSA indiqué.
+- **Plateforme / source d'origine :** PortSwigger Research, Gareth Heyes, 22 décembre 2026.
+- **Description non destructive :** la recherche illustre que l'absence de certains signes de ponctuation ne constitue pas une garantie d'absence d'exécution JavaScript.
+- **Intérêt corpus :** vérifier avec des textes fictifs inertes que les protections reposent sur l'échappement contextuel et les politiques de rendu plutôt que sur la seule présence de caractères particuliers ; contrôler la conservation du texte et la structure DOM attendue. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://portswigger.net/research/xss-golfing-with-ai ; https://portswigger.net/research/cross-site-scripting-research
+
+---
+
 ## 2026-12-22 — avis Symfony
 
 ### 2026-12-16 — Symfony UX Live Component — respect du type de contenu dans les vues d'erreur
@@ -1264,6 +1281,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-23** — Ajout de la recherche PortSwigger du 22 décembre : limites des hypothèses syntaxiques en JavaScript ; source primaire, contrôle défensif non exécuté.
 
 - **2026-12-22** — Ajout de CVE-2026-152734 / GHSA-vvm9-9738-r68q (Symfony UX Live Component) : cohérence du type de contenu dans les vues d'erreur ; bulletin mainteneur recoupé avec la fiche CVE, contrôle défensif non exécuté.
 
