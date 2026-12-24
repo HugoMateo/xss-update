@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-24 — avis Sylius
+
+### 2026-12-22 — Sylius Admin MCP Server Plugin — validation des redirections OAuth
+
+- **Famille :** `stored-xss`, `defensive-validation`, `oauth`
+- **Contexte :** intégrité des métadonnées de redirection des clients OAuth.
+- **Produit :** Sylius Admin MCP Server Plugin >= 0.1.0 et < 0.2.2 ; corrigé en 0.2.2 selon CERT Polska.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-151212 / GHSA-qgc5-x2ww-hfwf.
+- **Plateforme / source d'origine :** CERT Polska, publication CVE du 22 décembre 2026 ; chercheur Nicholas Mullenski.
+- **Description non destructive :** défaut de validation des destinations de redirection persistées dans le flux OAuth.
+- **Intérêt corpus :** sur la version corrigée, vérifier la conformité des destinations à la politique OAuth avec des URL HTTPS fictives et des données inertes, ainsi que la conservation de cette politique après stockage. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://cert.pl/en/posts/2026/12/CVE-2026-144751/ ; https://www.cve.org/CVERecord?id=CVE-2026-151212 ; https://osv.dev/vulnerability/CVE-2026-151212
+
+---
+
 ## 2026-12-23 — avis sanitize-html
 
 ### 2026-11-11 — sanitize-html — cohérence du filtrage SVG animé
@@ -1298,6 +1315,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-24** — Ajout de CVE-2026-151212 / GHSA-qgc5-x2ww-hfwf (Sylius) : validation des redirections OAuth ; bulletin CERT Polska recoupé, contrôle défensif non exécuté.
 
 - **2026-12-23** — Ajout de CVE-2026-145156 / GHSA-8g6g-w2rq-xcmc (sanitize-html) : cohérence du filtrage SVG animé ; dates initiale et d'indexation distinguées, contrôle défensif non exécuté.
 
