@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-24 — avis AngularJS
+
+### 2026-12-21 — AngularJS — cohérence de la validation des liens
+
+- **Famille :** `dom-xss`, `defensive-validation`
+- **Contexte :** politique de sécurité des URL dans les composants de navigation.
+- **Produit :** AngularJS 1.0.5 à 1.0.8 et à partir de 1.1.3 ; projet libre en fin de vie. Correctifs commerciaux NES 1.9.13, 1.5.30 et 1.4.18 ; migration recommandée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-155758.
+- **Plateforme / source d'origine :** HeroDevs (CNA), Marco Ippolito et George Kalpakas ; publication le 21 décembre, fiche CVE actualisée le 23 décembre 2026.
+- **Description non destructive :** application incohérente de la politique de validation des liens selon les composants et les modes de rendu.
+- **Intérêt corpus :** sur les versions corrigées, vérifier avec des données inertes la conformité uniforme des liens à la politique de navigation ; privilégier des assertions sans exécution de script. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=2026-155758 ; https://www.herodevs.com/blog-posts/angularjs-security-release-3-new-cves-fixed-in-nes-december-2026
+
+---
+
 ## 2026-12-24 — avis Sylius
 
 ### 2026-12-22 — Sylius Admin MCP Server Plugin — validation des redirections OAuth
@@ -1315,6 +1332,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-24** — Ajout de CVE-2026-155758 (AngularJS) : cohérence de la validation des liens ; publication HeroDevs recoupée avec CVE, contrôle défensif non exécuté.
 
 - **2026-12-24** — Ajout de CVE-2026-151212 / GHSA-qgc5-x2ww-hfwf (Sylius) : validation des redirections OAuth ; bulletin CERT Polska recoupé, contrôle défensif non exécuté.
 
