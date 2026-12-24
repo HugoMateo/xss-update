@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-24 — avis Open WebUI
+
+### 2026-12-17 — Open WebUI — intégrité du rendu textuel des infobulles
+
+- **Famille :** `html-injection`, `defensive-validation`, `contextual-escaping`
+- **Contexte :** restitution des métadonnées de calendrier dans les interfaces partagées.
+- **Produit :** Open WebUI >= 0.9.0 et < 0.12.4 ; correctif 0.12.4.
+- **Navigateurs :** navigateur réel utilisé selon le mainteneur ; moteur non précisé.
+- **Identifiants :** CVE-2026-154784 / GHSA-mr2p-7qj4-wg92.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 17 décembre 2026 ; CVE publié le 24 décembre ; fullstackpotato (signalement), Classic298 (correctif).
+- **Description non destructive :** le correctif rétablit le rendu textuel par défaut des infobulles. Le bulletin décrit une injection HTML/CSS, sans exécution JavaScript arbitraire établie.
+- **Intérêt corpus :** sur la version corrigée, vérifier la restitution littérale de textes fictifs inertes et la stabilité de la présentation des composants partagés. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/open-webui/open-webui/security/advisories/GHSA-mr2p-7qj4-wg92 ; https://www.rapid7.com/db/vulnerabilities/cve-2026-154784/
+
+---
+
 ## 2026-12-24 — avis AngularJS
 
 ### 2026-12-21 — AngularJS — cohérence de la validation des liens
@@ -1332,6 +1349,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-24** — Ajout de CVE-2026-154784 / GHSA-mr2p-7qj4-wg92 (Open WebUI) : intégrité du rendu textuel des infobulles ; injection HTML/CSS distinguée de l'exécution JavaScript, contrôle défensif non exécuté.
 
 - **2026-12-24** — Ajout de CVE-2026-155758 (AngularJS) : cohérence de la validation des liens ; publication HeroDevs recoupée avec CVE, contrôle défensif non exécuté.
 
