@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-25 — avis AngularJS
+
+### 2026-12-21 — AngularJS — validation de la provenance des ressources
+
+- **Famille :** `dom-xss`, `defensive-validation`
+- **Contexte :** politique de confiance des URL de ressources et de modèles.
+- **Produit :** AngularJS >= 1.2.0-rc.3 ; projet libre en fin de vie ; correctifs NES 1.9.13, 1.5.30 et 1.4.18.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-155759.
+- **Plateforme / source d'origine :** HeroDevs (Marco Ippolito et George Kalpakas), publication du 21 décembre, fiche CVE actualisée le 23 décembre.
+- **Description non destructive :** la politique de confiance ne garantit pas systématiquement la concordance entre l'origine effective d'une ressource et l'origine autorisée.
+- **Intérêt corpus :** sur une version corrigée, vérifier avec des ressources fictives inertes que seules les origines explicitement autorisées sont acceptées ; distinct de CVE-2026-155758. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.herodevs.com/vulnerability-directory/cve-2026-155759 ; https://www.cve.org/CVERecord?id=2026-155759 ; https://nvd.nist.gov/vuln/detail/cve-2026-155759
+
+---
+
 ## 2026-12-24 — avis Open WebUI
 
 ### 2026-12-17 — Open WebUI — intégrité du rendu textuel des infobulles
@@ -1349,6 +1366,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-25** — Ajout de CVE-2026-155759 (AngularJS) : validation de la provenance des ressources ; sources recoupées, contrôle défensif non exécuté.
 
 - **2026-12-24** — Ajout de CVE-2026-154784 / GHSA-mr2p-7qj4-wg92 (Open WebUI) : intégrité du rendu textuel des infobulles ; injection HTML/CSS distinguée de l'exécution JavaScript, contrôle défensif non exécuté.
 
