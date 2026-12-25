@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-25 — avis Poppler
+
+### 2026-12-23 — Poppler — sécurité du rendu HTML issu de documents PDF
+
+- **Famille :** `defensive-validation`, `contextual-escaping`
+- **Contexte :** conversion PDF vers HTML, métadonnées et styles générés.
+- **Produit :** Poppler pdftohtml jusqu'à 26.12.0 incluse ; correctif non confirmé.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-158800 / GHSA-gpr7-9vqx-qwgm ; CVE-2026-158801 / GHSA-g7j4-8q4g-rvgg.
+- **Plateforme / source d'origine :** VulnCheck (CNA), publication le 23 décembre ; actualisation OSV le 24 décembre.
+- **Description non destructive :** deux défauts distincts de neutralisation des données documentaires dans le HTML généré.
+- **Intérêt corpus :** vérifier la séparation des données et du balisage dans les sorties de conversion, avec des documents fictifs inertes et des assertions de conformité du rendu. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://osv.dev/vulnerability/CVE-2026-158800 ; https://osv.dev/vulnerability/CVE-2026-158801 ; https://www.tenable.com/cve/CVE-2026-158800 ; https://www.tenable.com/cve/CVE-2026-158801
+
+---
+
 ## 2026-12-25 — avis UX4G et Docutils
 
 ### 2026-12-24 — UX4G — cohérence du rendu des composants
@@ -1413,6 +1430,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-25** — Ajout des deux avis Poppler CVE-2026-158800 et CVE-2026-158801, regroupés par pipeline de conversion ; correctif non confirmé, contrôles non exécutés.
 
 - **2026-12-25** — Ajout de deux entrées dédupliquées : UX4G (CVE-2026-158620 à 158623) et Docutils (CVE-2026-144966, rattrapage après actualisation du 22 décembre) ; contrôles défensifs non exécutés.
 
