@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-25 — avis Huginn
+
+### 2026-12-24 — Huginn — séparation du rendu des descriptions et des infobulles
+
+- **Famille :** `stored-xss`, `defensive-validation`, `contextual-escaping`
+- **Contexte :** rendu des descriptions de scénarios partagés et des composants d'aide.
+- **Produit :** Huginn <= v2026.12.21 selon le mainteneur ; correctif v2026.12.25.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-159648 / GHSA-8j9x-gppp-695h / GHSA-xxcv-245c-mpch.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 24 décembre 2026 ; signalement yalinGenc704 ; CVE publié le 25 décembre.
+- **Description non destructive :** le correctif sépare les descriptions utilisateur des composants d'aide HTML réservés à l'interface intégrée.
+- **Intérêt corpus :** sur la version corrigée, vérifier avec des descriptions fictives inertes que le rendu reste conforme à la politique de sécurité après stockage et partage, et que les contrôles d'aide intégrés restent fonctionnels. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/huginn/huginn/security/advisories/GHSA-8j9x-gppp-695h ; https://github.com/advisories/GHSA-xxcv-245c-mpch ; https://www.tenable.com/cve/CVE-2026-159648
+
+---
+
 ## 2026-12-25 — avis AngularJS
 
 ### 2026-12-21 — AngularJS — validation de la provenance des ressources
@@ -1366,6 +1383,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-25** — Ajout de CVE-2026-159648 / GHSA-8j9x-gppp-695h (Huginn) : séparation du rendu des descriptions et des infobulles ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
 - **2026-12-25** — Ajout de CVE-2026-155759 (AngularJS) : validation de la provenance des ressources ; sources recoupées, contrôle défensif non exécuté.
 
