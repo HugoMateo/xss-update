@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-25 — avis UX4G et Docutils
+
+### 2026-12-24 — UX4G — cohérence du rendu des composants
+
+- **Famille :** `dom-xss`, `defensive-validation`, `contextual-escaping`
+- **Contexte :** composants d'interface réutilisables.
+- **Produit :** UX4G Web Components avant 3.4.0 ; correctif 3.4.0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-158620, CVE-2026-158621, CVE-2026-158622, CVE-2026-158623.
+- **Plateforme / source d'origine :** CERT-In, CIVN-2026-0629, 24 décembre ; CVE indexées le 25 décembre ; Parth Shethia et Mayank Yadav.
+- **Description non destructive :** plusieurs composants présentent des défauts de neutralisation des données lors du rendu.
+- **Intérêt corpus :** sur la version corrigée, vérifier la restitution littérale de données fictives inertes et la cohérence des garanties de rendu entre composants. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIVN-2026-0629&pageid=PUBVLNOTES01 ; https://www.tenable.com/cve/CVE-2026-158620
+
+### 2026-12-04 — Docutils — cohérence de l'échappement des descriptions d'images
+
+- **Famille :** `defensive-validation`, `contextual-escaping`
+- **Contexte :** conversion de documentation reStructuredText en HTML.
+- **Produit :** Docutils avant 0.23.1 ; correctif 0.23.1.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-144966 / GHSA-v94f-35v7-v735.
+- **Plateforme / source d'origine :** VulnCheck ; CVE du 4 décembre, fiche GitLab actualisée le 22 décembre.
+- **Description non destructive :** défaut de cohérence de l'échappement des descriptions d'images dans les générateurs HTML.
+- **Intérêt corpus :** vérifier sur la version corrigée la restitution littérale de descriptions fictives inertes dans les différents formats HTML et le respect de la politique de rendu. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://advisories.gitlab.com/pypi/docutils/CVE-2026-144966/ ; https://security-tracker.debian.org/tracker/CVE-2026-144966 ; https://pypi.org/project/docutils/0.23.1/
+
+---
+
 ## 2026-12-25 — avis Huginn
 
 ### 2026-12-24 — Huginn — séparation du rendu des descriptions et des infobulles
@@ -1383,6 +1413,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-25** — Ajout de deux entrées dédupliquées : UX4G (CVE-2026-158620 à 158623) et Docutils (CVE-2026-144966, rattrapage après actualisation du 22 décembre) ; contrôles défensifs non exécutés.
 
 - **2026-12-25** — Ajout de CVE-2026-159648 / GHSA-8j9x-gppp-695h (Huginn) : séparation du rendu des descriptions et des infobulles ; avis mainteneur recoupé, contrôle défensif non exécuté.
 
