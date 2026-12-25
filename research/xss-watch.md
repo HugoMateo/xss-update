@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-25 — avis Argo CD
+
+### 2026-12-15 — Argo CD — intégrité du rendu SVG des badges
+
+- **Famille :** `stored-xss`, `svg`, `contextual-escaping`
+- **Contexte :** génération de badges d'état à partir de données applicatives.
+- **Produit :** Argo CD à partir de 1.2.0 ; correctifs 3.4.19, 3.5.13 et 3.6.7 selon la branche ; aucun correctif 1.x/2.x indiqué par le mainteneur.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-159568 / GHSA-88wr-8qw5-5gwv.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 15 décembre ; publication CVE/NVD le 24 décembre.
+- **Description non destructive :** défaut d'échappement des données dans les badges SVG générés.
+- **Intérêt corpus :** vérifier sur une version corrigée, avec des données fictives inertes, la séparation du texte et du balisage dans les documents SVG générés. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/argoproj/argo-cd/security/advisories/GHSA-88wr-8qw5-5gwv ; https://nvd.nist.gov/vuln/detail/cve-2026-159568
+
+---
+
 ## 2026-12-25 — avis Poppler
 
 ### 2026-12-23 — Poppler — sécurité du rendu HTML issu de documents PDF
@@ -1430,6 +1447,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-25** — Ajout de CVE-2026-159568 / GHSA-88wr-8qw5-5gwv (Argo CD) : intégrité du rendu SVG des badges ; publication initiale et indexation CVE distinguées, contrôle défensif non exécuté.
 
 - **2026-12-25** — Ajout des deux avis Poppler CVE-2026-158800 et CVE-2026-158801, regroupés par pipeline de conversion ; correctif non confirmé, contrôles non exécutés.
 
