@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-26 — avis Gravitee
+
+### 2026-12-23 — Gravitee API Management — sanitisation des pages documentaires
+
+- **Famille :** `stored-xss`, `sanitizer`, `defensive-validation`
+- **Contexte :** rendu des pages Markdown et AsciiDoc du Next Developer Portal.
+- **Produit :** Gravitee API Management ; plages affectées selon le CNA : 4.4.0 à avant 4.10.44, 4.11.0 à avant 4.11.41, 4.12.0 à avant 4.12.35, 4.13.0 à avant 4.13.13, 4.14.0 à avant 4.14.3.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-158933 / GHSA-62xx-c6q9-w96c.
+- **Plateforme / source d'origine :** Gravitee, PR #23649 fusionnée le 3 décembre 2026 ; CVE publiée par VulnCheck le 23 décembre ; indexation appsec.fyi le 26 décembre.
+- **Description non destructive :** le mainteneur harmonise la sanitisation des pages documentaires entre les composants du portail.
+- **Intérêt corpus :** sur les versions corrigées, vérifier avec des documents fictifs inertes que les deux formats respectent la même politique de rendu et préservent les éléments de présentation autorisés. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/gravitee-io/gravitee-api-management/pull/23649 ; https://www.cve.org/CVERecord?id=CVE-2026-158933 ; https://nvd.nist.gov/vuln/detail/cve-2026-158933 ; https://github.com/advisories/GHSA-62xx-c6q9-w96c
+
+---
+
 ## 2026-12-26 — avis Symfony
 
 ### 2026-12-16 — Symfony UX Icons — cohérence de la sanitisation SVG
@@ -1464,6 +1481,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-26** — Ajout de CVE-2026-158933 / GHSA-62xx-c6q9-w96c (Gravitee) : cohérence de la sanitisation documentaire ; PR mainteneur et CNA recoupés, test non exécuté.
 
 - **2026-12-26** — Rattrapage de CVE-2026-152729 / GHSA-8f38-pqj2-jg75 (Symfony UX Icons) : correctif complémentaire, contrôle défensif non exécuté.
 
