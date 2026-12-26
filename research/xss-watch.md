@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-27 — avis EasyDiscuss et Odysseus
+
+### 2026-12-26 — EasyDiscuss — sécurité du rendu des discussions
+
+- **Famille :** `stored-xss`, `defensive-validation`, `contextual-escaping`
+- **Contexte :** rendu BBCode et noms de pièces jointes.
+- **Produit :** extension Joomla EasyDiscuss 1.0.0 à 5.0.20 ; correctif 5.0.21 selon la description CVE.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-155701.
+- **Plateforme / source d'origine :** CNA Joomla, 26 décembre 2026 ; StackIdeas.
+- **Description non destructive :** défauts de validation des ressources et d'échappement des métadonnées de pièces jointes.
+- **Intérêt corpus :** sur la version corrigée, vérifier avec des ressources et noms fictifs inertes le respect des politiques de rendu et de provenance. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.tenable.com/cve/CVE-2026-155701 ; https://www.openadvisories.org/vuln/CVE-2026-155701 ; référence fournisseur signalée par le CNA (accès direct non obtenu) : https://stackideas.com/blog/easydiscuss-5-0-21-released
+
+### 2026-12-16 — Odysseus — rendu des titres de documents générés par IA
+
+- **Famille :** `stored-xss`, `defensive-validation`, `contextual-escaping`
+- **Contexte :** affichage des titres de documents partagés dans les onglets.
+- **Produit :** Odysseus <= 1.0.3 ; correctif de développement 1.0.4-dev.s1, correctif stable non confirmé.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-fhqp-jwrr-q4p5 / ENDOR-VUL-2026-06061.
+- **Plateforme / source d'origine :** GitHub Security Advisories et Endor Labs (Peyton Kennedy), 16 décembre 2026 ; reprise le 24 décembre.
+- **Description non destructive :** traitement incohérent des titres générés entre les composants d'affichage.
+- **Intérêt corpus :** vérifier sur la version corrigée que les titres fictifs inertes sont traités comme du texte dans toutes les vues, indépendamment de leur origine humaine ou générée. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-fhqp-jwrr-q4p5?ref=explainx ; https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace
+
+---
+
 ## 2026-12-26 — avis Symfony complémentaire
 
 ### 2026-12-16 — Symfony UX Icons — intégrité du rendu après transformation
@@ -1498,6 +1528,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de CVE-2026-155701 (EasyDiscuss) et GHSA-fhqp-jwrr-q4p5 (Odysseus, rattrapage) ; contrôles défensifs non exécutés, source fournisseur EasyDiscuss inaccessible directement.
 
 - **2026-12-26** — Ajout de CVE-2026-152730 / GHSA-xc58-gx8m-36qq : intégrité du rendu SVG après transformation ; rattrapage, sources recoupées, tests non exécutés.
 
