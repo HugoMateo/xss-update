@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-26 — avis Symfony
+
+### 2026-12-16 — Symfony UX Icons — cohérence de la sanitisation SVG
+
+- **Famille :** `svg`, `sanitizer`, `defensive-validation`
+- **Contexte :** rendu des icônes SVG locales dans les pages HTML.
+- **Produit :** symfony/ux-icons >= 2.36.1 et < 2.36.5 ; >= 3.2.0 et < 3.9.1 ; correctifs 2.36.5 et 3.9.1.
+- **Navigateurs :** moteurs et versions non précisés.
+- **Identifiants :** CVE-2026-152729 / GHSA-8f38-pqj2-jg75 ; correctif complémentaire de CVE-2026-55877.
+- **Plateforme / source d'origine :** Symfony, 16 décembre 2026 ; Anthropic OSS Scanner, correctif Nicolas Grekas.
+- **Description non destructive :** le mainteneur documente un défaut résiduel de cohérence entre la validation et le rendu des icônes.
+- **Intérêt corpus :** sur les versions corrigées, vérifier avec des icônes fictives inertes la conformité du rendu à la politique de sécurité, y compris après renouvellement du cache. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://symfony.com/cve-2026-152729 ; https://www.cve.org/CVERecord?id=2026-152729 ; https://www.tenable.com/cve/CVE-2026-152729
+
+---
+
 ## 2026-12-25 — avis Argo CD
 
 ### 2026-12-15 — Argo CD — intégrité du rendu SVG des badges
@@ -1447,6 +1464,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-26** — Rattrapage de CVE-2026-152729 / GHSA-8f38-pqj2-jg75 (Symfony UX Icons) : correctif complémentaire, contrôle défensif non exécuté.
 
 - **2026-12-25** — Ajout de CVE-2026-159568 / GHSA-88wr-8qw5-5gwv (Argo CD) : intégrité du rendu SVG des badges ; publication initiale et indexation CVE distinguées, contrôle défensif non exécuté.
 
