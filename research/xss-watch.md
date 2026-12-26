@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-26 — avis Symfony complémentaire
+
+### 2026-12-16 — Symfony UX Icons — intégrité du rendu après transformation
+
+- **Famille :** `svg`, `sanitizer`, `defensive-validation`
+- **Contexte :** cycle de rendu et de mise à jour des icônes SVG.
+- **Produit :** symfony/ux-icons >= 2.36.1 et < 2.36.5 ; >= 3.2.0 et < 3.9.1 ; correctifs 2.36.5 et 3.9.1.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-152730 / GHSA-xc58-gx8m-36qq.
+- **Plateforme / source d'origine :** Symfony, 16 décembre 2026 ; Anthropic OSS Scanner, correctif Nicolas Grekas.
+- **Description non destructive :** le correctif renforce la politique de validation des éléments SVG et la cohérence du rendu après mise à jour de la page.
+- **Intérêt corpus :** vérifier sur les versions corrigées, avec des icônes fictives inertes, la conservation de la politique de rendu après actualisation de composants et la préservation des icônes légitimes. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://symfony.com/blog/cve-2026-152730-xss-in-symfony-ux-icons-via-non-svg-elements-that-pages-turn-into-html-incomplete-fix-for-cve-2026-55877 ; https://osv.dev/vulnerability/CVE-2026-152730 ; https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2026-152730
+
+---
+
 ## 2026-12-26 — avis Gravitee
 
 ### 2026-12-23 — Gravitee API Management — sanitisation des pages documentaires
@@ -1481,6 +1498,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-26** — Ajout de CVE-2026-152730 / GHSA-xc58-gx8m-36qq : intégrité du rendu SVG après transformation ; rattrapage, sources recoupées, tests non exécutés.
 
 - **2026-12-26** — Ajout de CVE-2026-158933 / GHSA-62xx-c6q9-w96c (Gravitee) : cohérence de la sanitisation documentaire ; PR mainteneur et CNA recoupés, test non exécuté.
 
