@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-27 — OWASP Java HTML Sanitizer
+
+### 2026-12-27 — cohérence du prétraitement
+
+- **Famille :** `sanitizer`, `defensive-validation`
+- **Contexte :** application des politiques de filtrage HTML.
+- **Produit :** OWASP Java HTML Sanitizer ; mise à niveau recommandée vers 20261227.1 ou ultérieure ; plage exacte non confirmée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-28jq-q57x-2h3r.
+- **Plateforme / source d'origine :** documentation officielle OWASP Java HTML Sanitizer.
+- **Description non destructive :** application incomplète du prétraitement de sécurité.
+- **Intérêt corpus :** vérifier sur la version corrigée que les étapes de validation configurées sont effectivement exécutées, avec des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/OWASP/java-html-sanitizer/blob/main/docs/vulnerabilities.md
+
+### 2026-12-26 — intégrité de la sérialisation CSS
+
+- **Famille :** `sanitizer`, `contextual-escaping`
+- **Contexte :** sérialisation du contenu HTML et CSS.
+- **Produit :** OWASP Java HTML Sanitizer ; mise à niveau recommandée vers 20261226.1 ou ultérieure ; plage exacte non confirmée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-w86w-3vj4-3qcv.
+- **Plateforme / source d'origine :** documentation officielle OWASP Java HTML Sanitizer.
+- **Description non destructive :** défaut de conservation des garanties de sécurité lors du rendu.
+- **Intérêt corpus :** vérifier la conformité du document final à la politique de filtrage avec des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/OWASP/java-html-sanitizer/blob/main/docs/vulnerabilities.md
+
+---
+
 ## 2026-12-27 — avis de rendu Markdown et aperçu de courriel
 
 ### 2026-12-26 — markdown-to-jsx — cohérence du rendu des composants
@@ -1558,6 +1588,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de GHSA-28jq-q57x-2h3r et GHSA-w86w-3vj4-3qcv : deux avis OWASP, contrôles défensifs non exécutés.
 
 - **2026-12-27** — Ajout de CVE-2026-160210 et CVE-2026-160394 : contrôles défensifs du rendu et de l'isolation ; sources CVE relayées recoupées, tests non exécutés.
 
