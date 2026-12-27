@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-27 — OWASP Java HTML Sanitizer : intégrité des frontières de rendu
+
+### 2026-12-26 — isolation du contenu suivant un formulaire
+
+- **Famille :** `sanitizer`, `defensive-validation`
+- **Contexte :** isolation du fragment HTML filtré dans le document hôte.
+- **Produit :** OWASP Java HTML Sanitizer ; mise à niveau recommandée vers 20261226.1 ou ultérieure ; plage exacte non confirmée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-hfjw-hcgj-385x.
+- **Plateforme / source d'origine :** documentation officielle du mainteneur.
+- **Description non destructive :** la frontière du fragment filtré peut ne pas être respectée par certaines politiques de rendu.
+- **Intérêt corpus :** vérifier avec des éléments inertes que le contenu hôte suivant le fragment conserve son appartenance structurelle.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/OWASP/java-html-sanitizer/blob/main/docs/vulnerabilities.md
+
+### 2026-12-26 — isolation du contenu suivant un lien
+
+- **Famille :** `sanitizer`, `defensive-validation`
+- **Contexte :** intégrité structurelle du document après insertion de HTML filtré.
+- **Produit :** OWASP Java HTML Sanitizer ; plage affectée et version corrective non confirmées dans l'extrait consulté.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-fxg9-3c4x-hx6v.
+- **Plateforme / source d'origine :** documentation officielle du mainteneur.
+- **Description non destructive :** certaines politiques ne garantissent pas l'isolation du contenu suivant un fragment contenant un lien.
+- **Intérêt corpus :** vérifier que les éléments sentinelles inertes du document hôte restent indépendants du fragment filtré.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/OWASP/java-html-sanitizer/blob/main/docs/vulnerabilities.md
+
+---
+
 ## 2026-12-27 — OWASP Java HTML Sanitizer
 
 ### 2026-12-27 — cohérence du prétraitement
@@ -1588,6 +1618,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de GHSA-hfjw-hcgj-385x et GHSA-fxg9-3c4x-hx6v (OWASP Java HTML Sanitizer) : intégrité des frontières de rendu ; source mainteneur, contrôles non exécutés.
 
 - **2026-12-27** — Ajout de GHSA-28jq-q57x-2h3r et GHSA-w86w-3vj4-3qcv : deux avis OWASP, contrôles défensifs non exécutés.
 
