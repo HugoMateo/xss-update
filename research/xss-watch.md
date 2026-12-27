@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-27 — Gravitee et Sdcb Chats : garanties de rendu
+
+### 2026-12-23 — Gravitee API Management
+
+- **Famille :** `stored-xss`, `sanitizer`, `defensive-validation`
+- **Contexte :** rendu des descriptions dans le portail historique.
+- **Produit :** Gravitee API Management ; versions affectées jusqu'à 4.9.42 et branches 4.10 à 4.14 avant respectivement 4.10.48, 4.11.45, 4.12.39, 4.13.18, 4.14.7.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-158883 / GHSA-h5qj-6j4p-p8f9.
+- **Plateforme / source d'origine :** VulnCheck (CNA), William Pierson.
+- **Description non destructive :** incohérence entre filtrage et rendu final des descriptions ; CVSS 4.0 de 9,3 selon le CNA.
+- **Intérêt corpus :** vérifier avec des chaînes inertes que les descriptions restent du texte après toutes les transformations.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-158883 ; https://github.com/advisories/GHSA-h5qj-6j4p-p8f9 ; https://github.com/gravitee-io/gravitee-api-management/releases/tag/4.12.39
+
+### 2026-12-26 — Sdcb Chats (publication CVE ; divulgation le 25 décembre selon le CNA)
+
+- **Famille :** `stored-xss`, `defensive-validation`
+- **Contexte :** restitution des fichiers téléversés.
+- **Produit :** Sdcb Chats avant 1.17.1.811 ; correctif 1.17.1.811.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-160393.
+- **Plateforme / source d'origine :** VulnCheck (CNA), Zachariah Mithani.
+- **Description non destructive :** garanties insuffisantes concernant le type de contenu et l'isolation des fichiers servis ; CVSS 4.0 de 8,5 selon le CNA.
+- **Intérêt corpus :** contrôler les en-têtes de réponse et l'isolation des fichiers de test inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://app.opencve.io/cve/CVE-2026-160393 ; https://www.tenable.com/cve/CVE-2026-160393 ; https://github.com/sdcb/chats/releases/tag/1.17.1.811
+
+---
+
 ## 2026-12-27 — OWASP Java HTML Sanitizer : validation des styles
 
 ### 2026-12-26 — cohérence des politiques CSS
@@ -1635,6 +1665,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de CVE-2026-158883 / GHSA-h5qj-6j4p-p8f9 et CVE-2026-160393 : garanties de rendu et isolation des fichiers ; sources CNA recoupées, tests non exécutés.
 
 - **2026-12-27** — Ajout de GHSA-5595-6v3p-453q (OWASP Java HTML Sanitizer) : validation CSS des politiques personnalisées ; source mainteneur, contrôle défensif non exécuté.
 
