@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-27 — OWASP Java HTML Sanitizer : validation des styles
+
+### 2026-12-26 — cohérence des politiques CSS
+
+- **Famille :** `sanitizer`, `defensive-validation`
+- **Contexte :** validation des styles dans les politiques de filtrage HTML personnalisées.
+- **Produit :** OWASP Java HTML Sanitizer ; mise à niveau recommandée vers 20261226.1 ou ultérieure ; plage exacte non confirmée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-5595-6v3p-453q.
+- **Plateforme / source d'origine :** documentation officielle du mainteneur.
+- **Description non destructive :** certaines configurations de politique ne garantissent pas la validation CSS attendue ; sévérité modérée selon le mainteneur.
+- **Intérêt corpus :** vérifier avec des déclarations CSS inertes que les règles de validation configurées sont effectivement appliquées et que les styles hors politique sont rejetés.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/OWASP/java-html-sanitizer/blob/main/docs/vulnerabilities.md
+
+---
+
 ## 2026-12-27 — OWASP Java HTML Sanitizer : intégrité des frontières de rendu
 
 ### 2026-12-26 — isolation du contenu suivant un formulaire
@@ -1618,6 +1635,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de GHSA-5595-6v3p-453q (OWASP Java HTML Sanitizer) : validation CSS des politiques personnalisées ; source mainteneur, contrôle défensif non exécuté.
 
 - **2026-12-27** — Ajout de GHSA-hfjw-hcgj-385x et GHSA-fxg9-3c4x-hx6v (OWASP Java HTML Sanitizer) : intégrité des frontières de rendu ; source mainteneur, contrôles non exécutés.
 
