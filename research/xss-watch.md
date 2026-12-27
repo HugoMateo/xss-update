@@ -28,6 +28,36 @@ source: URL
 
 
 
+## 2026-12-27 — avis de rendu Markdown et aperçu de courriel
+
+### 2026-12-26 — markdown-to-jsx — cohérence du rendu des composants
+
+- **Famille :** `defensive-validation`, `contextual-escaping`
+- **Contexte :** conversion Markdown en composants d'interface.
+- **Produit :** markdown-to-jsx >= 3.1.0 et < 9.10.6 ; corrigé en 9.10.6.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-160210.
+- **Plateforme / source d'origine :** VulnCheck (CNA), 26 décembre 2026.
+- **Description non destructive :** incohérence de validation des propriétés lors du rendu des composants.
+- **Intérêt corpus :** sur la version corrigée, vérifier que les propriétés de données fictives restent inertes et respectent la politique de rendu. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://osv.dev/vulnerability/CVE-2026-160210 ; https://www.tenable.com/cve/CVE-2026-160210
+
+### 2026-12-26 — smtp4dev — isolation des aperçus de courriel
+
+- **Famille :** `stored-xss`, `defensive-validation`
+- **Contexte :** aperçu des pièces de messages.
+- **Produit :** smtp4dev < 3.17.0 ; corrigé en 3.17.0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-160394.
+- **Plateforme / source d'origine :** VulnCheck (CNA), 26 décembre 2026.
+- **Description non destructive :** isolation insuffisante des contenus affichés dans les aperçus.
+- **Intérêt corpus :** sur la version corrigée, vérifier avec des documents fictifs inertes que les aperçus respectent les politiques d'isolation. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://osv.dev/vulnerability/CVE-2026-160394 ; https://www.tenable.com/cve/CVE-2026-160394
+
+---
+
 ## 2026-12-27 — avis EasyDiscuss et Odysseus
 
 ### 2026-12-26 — EasyDiscuss — sécurité du rendu des discussions
@@ -1528,6 +1558,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-27** — Ajout de CVE-2026-160210 et CVE-2026-160394 : contrôles défensifs du rendu et de l'isolation ; sources CVE relayées recoupées, tests non exécutés.
 
 - **2026-12-27** — Ajout de CVE-2026-155701 (EasyDiscuss) et GHSA-fhqp-jwrr-q4p5 (Odysseus, rattrapage) ; contrôles défensifs non exécutés, source fournisseur EasyDiscuss inaccessible directement.
 
