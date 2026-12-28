@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-28 — Zimbra : rendu sécurisé des métadonnées de messagerie
+
+### 2026-12-02 — Rapid7, Zimbra Collaboration Suite (rattrapage)
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** affichage des données de calendrier et des invitations de partage dans les clients web Classic et Modern.
+- **Produit :** Zimbra Collaboration Suite ; cas évalués sur 10.1.20, et CVE-2026-93648 également sur 10.1.21. Correctifs : 10.1.21 pour CVE-2026-93647, CVE-2026-93641 et CVE-2026-93642 ; 10.1.23 pour CVE-2026-93648.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-93647 ; CVE-2026-93648 ; CVE-2026-93641 ; CVE-2026-93642.
+- **Plateforme / source d'origine :** Rapid7, publication technique du 2 décembre, actualisée après le correctif du 17 décembre.
+- **Description non destructive :** quatre défauts de rendu de métadonnées de messagerie et de calendrier, répartis entre les deux interfaces web.
+- **Intérêt corpus :** vérifier avec des fixtures inertes que les métadonnées restent du texte dans les vues de calendrier et de partage, et que les deux interfaces respectent les mêmes garanties.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/
+
+---
+
 ## 2026-12-28 — Symfony UX Icons : validation des données d’icônes
 
 ### 2026-12-16 — Symfony UX Icons (rattrapage)
@@ -1682,6 +1699,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-28** — Ajout de quatre références Zimbra regroupées par famille (CVE-2026-93647, CVE-2026-93648, CVE-2026-93641, CVE-2026-93642) ; source primaire Rapid7, rattrapage, tests non exécutés.
 
 - **2026-12-28** — Rattrapage de CVE-2026-152731 / GHSA-j8v9-xh93-4qww (Symfony UX Icons) : validation intégrale des données et cohérence du cache ; source CNA, tests non exécutés.
 
