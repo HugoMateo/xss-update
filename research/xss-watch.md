@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-28 — Symfony UX Icons : validation des données d’icônes
+
+### 2026-12-16 — Symfony UX Icons (rattrapage)
+
+- **Famille :** `svg`, `sanitizer`, `defensive-validation`
+- **Contexte :** validation et restitution des icônes distantes.
+- **Produit :** Symfony UX Icons >=2.36.1 et <2.36.5 ; >=3.2.0 et <3.9.1. Correctifs : 2.36.5 et 3.9.1.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-152731 / GHSA-j8v9-xh93-4qww.
+- **Plateforme / source d'origine :** Symfony (CNA), Anthropic OSS Scanner ; correctif Nicolas Grekas.
+- **Description non destructive :** divergence entre validation des données d’icônes et restitution finale ; le correctif renforce le rejet des entrées invalides. Le mainteneur recommande également de purger le cache des icônes après mise à niveau.
+- **Intérêt corpus :** vérifier avec des fixtures inertes que les données invalides sont rejetées intégralement et que les garanties de validation persistent après renouvellement du cache.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=2026-152731 ; https://symfony.com/cve-2026-152731 ; https://github.com/advisories/GHSA-j8v9-xh93-4qww
+
+---
+
 ## 2026-12-27 — Gravitee et Sdcb Chats : garanties de rendu
 
 ### 2026-12-23 — Gravitee API Management
@@ -1665,6 +1682,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-28** — Rattrapage de CVE-2026-152731 / GHSA-j8v9-xh93-4qww (Symfony UX Icons) : validation intégrale des données et cohérence du cache ; source CNA, tests non exécutés.
 
 - **2026-12-27** — Ajout de CVE-2026-158883 / GHSA-h5qj-6j4p-p8f9 et CVE-2026-160393 : garanties de rendu et isolation des fichiers ; sources CNA recoupées, tests non exécutés.
 
