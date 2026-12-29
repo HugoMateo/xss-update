@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-29 — Koillection : sécurité du rendu des légendes
+
+### 2026-12-29 — publication CVE
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** affichage des légendes de galeries sur les pages partagées.
+- **Produit :** Koillection avant 1.9.0 ; correctif 1.9.0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-161408 ; GHSA-m57v-9892-mx97 ; GHSA-563x-8r63-gmfm (fiche indexée).
+- **Plateforme / source d'origine :** MITRE (CNA), registre CVE ; avis du mainteneur référencé par OSV.
+- **Description non destructive :** défaut de conservation des garanties d'échappement lors du rendu secondaire des légendes de galerie.
+- **Intérêt corpus :** vérifier avec des chaînes inertes que les légendes restent du texte lors du rendu initial et secondaire, et que les caractères réservés sont affichés correctement.
+- **Statut :** `à intégrer`
+- **Sources :** https://osv.dev/vulnerability/CVE-2026-161408 ; https://github.com/advisories/GHSA-563x-8r63-gmfm ; https://www.tenable.com/cve/CVE-2026-161408
+
+---
+
 ## 2026-12-29 — lxml-html-clean : cohérence du filtrage HTML
 
 ### 2026-11-26 — lxml-html-clean (rattrapage ; CVE publiées le 2 décembre)
@@ -1750,6 +1767,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-29** — Ajout dédupliqué de Koillection (CVE-2026-161408) : contrôle défensif du rendu des légendes de galerie ; correctif 1.9.0, recoupement documentaire OSV/GHSA/Tenable.
 
 - **2026-12-29** — Ajout de deux avis lxml-html-clean (CVE-2026-141555 et CVE-2026-141556), regroupés par produit ; sources mainteneur et Ubuntu recoupées, tests non exécutés.
 
