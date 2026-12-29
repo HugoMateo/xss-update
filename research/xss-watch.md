@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-29 — Outstatic : isolation du rendu des médias
+
+### 2026-12-22 — Outstatic (rattrapage)
+
+- **Famille :** `defensive-validation`, `svg`
+- **Contexte :** restitution HTTP de fichiers médias distants dans un CMS.
+- **Produit :** Outstatic, de 1.5.0-canary.0 inclus à 2.2.6 exclu ; correctif 2.2.6.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-158278 ; GHSA-m5mx-r6vf-843p.
+- **Plateforme / source d'origine :** VulnCheck (CNA), registre CVE du 22 décembre 2026.
+- **Description non destructive :** garanties insuffisantes de typage HTTP et de politique de sécurité lors de la restitution des médias.
+- **Intérêt corpus :** vérifier avec des fichiers fictifs inertes que les réponses respectent les types de contenu autorisés et les politiques d'isolation attendues.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-158278 ; https://www.tenable.com/cve/CVE-2026-158278 ; https://patchstack.com/database/npm/npm/outstatic/vulnerability/npm-cross-site-scripting-in-the-media-route-can-expose-an-editor-s-github-token
+
+---
+
 ## 2026-12-29 — Redactor JS : validation du contenu éditorial
 
 ### 2026-12-23 — Redactor JS (rattrapage)
@@ -1716,6 +1733,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-29** — Ajout de CVE-2026-158278 / GHSA-m5mx-r6vf-843p (Outstatic) : typage HTTP et isolation des médias ; registre CNA recoupé, avis mainteneur inaccessible, tests non exécutés.
 
 - **2026-12-29** — Ajout de CVE-2026-153512 (Redactor JS, validation du contenu éditorial) ; rattrapage, correctif non confirmé, aucun test exécuté.
 
