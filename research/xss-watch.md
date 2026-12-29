@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-29 — lxml-html-clean : cohérence du filtrage HTML
+
+### 2026-11-26 — lxml-html-clean (rattrapage ; CVE publiées le 2 décembre)
+
+- **Famille :** `sanitizer`, `defensive-validation`, `parser-differential`
+- **Contexte :** nettoyage HTML et restitution dans un navigateur.
+- **Produit :** lxml-html-clean jusqu'à 0.4.6 inclus ; correctif 0.4.7.
+- **Navigateurs :** versions et moteurs non précisés.
+- **Identifiants :** CVE-2026-141555 / GHSA-vfhw-gfwp-vxfj ; CVE-2026-141556 / GHSA-5gvf-7wqf-r4cv.
+- **Plateforme / source d'origine :** mainteneur fedora-python, GitHub Security Advisories.
+- **Description non destructive :** deux défauts distincts de conservation des garanties de filtrage, concernant les commentaires HTML et la couverture de validation des attributs.
+- **Intérêt corpus :** vérifier avec des fragments inertes la stabilité structurelle du rendu et la conformité des attributs à une politique explicite. Le mainteneur déconseille cette bibliothèque pour les environnements sensibles.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-vfhw-gfwp-vxfj ; https://github.com/advisories/GHSA-5gvf-7wqf-r4cv ; https://ubuntu.com/security/CVE-2026-141555 ; https://ubuntu.com/security/CVE-2026-141556 ; https://github.com/fedora-python/lxml_html_clean
+
+---
+
 ## 2026-12-29 — Outstatic : isolation du rendu des médias
 
 ### 2026-12-22 — Outstatic (rattrapage)
@@ -1733,6 +1750,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-29** — Ajout de deux avis lxml-html-clean (CVE-2026-141555 et CVE-2026-141556), regroupés par produit ; sources mainteneur et Ubuntu recoupées, tests non exécutés.
 
 - **2026-12-29** — Ajout de CVE-2026-158278 / GHSA-m5mx-r6vf-843p (Outstatic) : typage HTTP et isolation des médias ; registre CNA recoupé, avis mainteneur inaccessible, tests non exécutés.
 
