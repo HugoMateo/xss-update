@@ -28,6 +28,23 @@ source: URL
 
 
 
+## 2026-12-29 — Redactor JS : validation du contenu éditorial
+
+### 2026-12-23 — Redactor JS (rattrapage)
+
+- **Famille :** `sanitizer`, `defensive-validation`
+- **Contexte :** rendu de contenu dans un éditeur WYSIWYG.
+- **Produit :** Redactor JS 4 et versions antérieures selon le CNA ; correctif non confirmé.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-153512.
+- **Plateforme / source d'origine :** MITRE (CNA), publication du 23 décembre 2026.
+- **Description non destructive :** garanties insuffisantes de sanitisation du contenu éditorial.
+- **Intérêt corpus :** vérifier avec des documents fictifs inertes que le rendu respecte la politique de contenu autorisé et conserve la mise en forme légitime.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-153512 ; https://radar.cloudflare.com/zero-wire/cves/CVE-2026-153512
+
+---
+
 ## 2026-12-28 — Zimbra : rendu sécurisé des métadonnées de messagerie
 
 ### 2026-12-02 — Rapid7, Zimbra Collaboration Suite (rattrapage)
@@ -1699,6 +1716,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-29** — Ajout de CVE-2026-153512 (Redactor JS, validation du contenu éditorial) ; rattrapage, correctif non confirmé, aucun test exécuté.
 
 - **2026-12-28** — Ajout de quatre références Zimbra regroupées par famille (CVE-2026-93647, CVE-2026-93648, CVE-2026-93641, CVE-2026-93642) ; source primaire Rapid7, rattrapage, tests non exécutés.
 
