@@ -28,6 +28,64 @@ source: URL
 
 
 
+## 2026-12-30 — HTML Minifier : intégrité des transformations
+
+Avis publiés le 22 décembre, CVE datées du 29 décembre et fiches GitHub actualisées le 30 décembre. Les variantes html-minifier-next et html-minifier-terser sont également signalées sans correctif dans les fiches consultées.
+
+### 2026-12-22 — Cohérence du parsing HTML
+
+- **Famille :** `parser-differential`, `defensive-validation`
+- **Contexte :** transformation HTML avant restitution navigateur.
+- **Produit :** html-minifier jusqu’à 5.6.0 ; correctif 5.6.1.
+- **Navigateurs :** versions et moteurs non précisés.
+- **Identifiants :** CVE-2026-162107 / GHSA-8qm5-hj8f-2jcg.
+- **Plateforme / source d'origine :** mainteneur j9t, GitHub Security Advisories.
+- **Description non destructive :** défaut de conservation des garanties de sécurité lors de la minification (cohérence du parsing html).
+- **Intérêt corpus :** Vérifier la stabilité structurelle du DOM avant et après minification. Utiliser uniquement des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-8qm5-hj8f-2jcg ; https://www.tenable.com/cve/CVE-2026-162107
+
+### 2026-12-22 — Préservation des zones textuelles
+
+- **Famille :** `parser-differential`, `defensive-validation`
+- **Contexte :** transformation HTML avant restitution navigateur.
+- **Produit :** html-minifier jusqu’à 5.6.0 ; correctif 5.6.1.
+- **Navigateurs :** versions et moteurs non précisés.
+- **Identifiants :** CVE-2026-162109 / GHSA-rhj3-8v7v-9x9v.
+- **Plateforme / source d'origine :** mainteneur j9t, GitHub Security Advisories.
+- **Description non destructive :** défaut de conservation des garanties de sécurité lors de la minification (préservation des zones textuelles).
+- **Intérêt corpus :** Vérifier que les zones textuelles conservent leur caractère inerte. Utiliser uniquement des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-rhj3-8v7v-9x9v ; https://www.tenable.com/cve/CVE-2026-162109
+
+### 2026-12-22 — Isolation des modèles intégrés
+
+- **Famille :** `contextual-escaping`, `defensive-validation`
+- **Contexte :** transformation HTML avant restitution navigateur.
+- **Produit :** html-minifier 1.5.0 à 5.5.3 ; correctif 5.6.0.
+- **Navigateurs :** versions et moteurs non précisés.
+- **Identifiants :** CVE-2026-162111 / GHSA-w94h-pxwq-2r67.
+- **Plateforme / source d'origine :** mainteneur j9t, GitHub Security Advisories.
+- **Description non destructive :** défaut de conservation des garanties de sécurité lors de la minification (isolation des modèles intégrés).
+- **Intérêt corpus :** Vérifier la préservation des frontières des modèles lors des transformations. Utiliser uniquement des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-w94h-pxwq-2r67 ; https://www.tenable.com/cve/CVE-2026-162111
+
+### 2026-12-22 — Intégrité des URL
+
+- **Famille :** `defensive-validation`, `defensive-validation`
+- **Contexte :** transformation HTML avant restitution navigateur.
+- **Produit :** html-minifier 0.6.7 à 5.5.3 ; correctif 5.6.0.
+- **Navigateurs :** versions et moteurs non précisés.
+- **Identifiants :** CVE-2026-162112 / GHSA-64vc-xmc6-68xc.
+- **Plateforme / source d'origine :** mainteneur j9t, GitHub Security Advisories.
+- **Description non destructive :** défaut de conservation des garanties de sécurité lors de la minification (intégrité des url).
+- **Intérêt corpus :** Vérifier que les URL légitimes conservent leur origine et leur schéma après optimisation. Utiliser uniquement des données inertes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-64vc-xmc6-68xc ; https://www.tenable.com/cve/CVE-2026-162112
+
+---
+
 ## 2026-12-29 — Koillection : sécurité du rendu des légendes
 
 ### 2026-12-29 — publication CVE
@@ -1767,6 +1825,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-30** — Ajout de CVE-2026-162107, CVE-2026-162109, CVE-2026-162111, CVE-2026-162112 : quatre contrôles défensifs de minification, regroupés par produit ; tests non exécutés.
 
 - **2026-12-29** — Ajout dédupliqué de Koillection (CVE-2026-161408) : contrôle défensif du rendu des légendes de galerie ; correctif 1.9.0, recoupement documentaire OSV/GHSA/Tenable.
 
