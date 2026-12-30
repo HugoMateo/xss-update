@@ -1837,7 +1837,22 @@ sources:
 
 ---
 
+### 2026-12-26 — HTML Minifier : intégrité des frontières de modèles
+
+- **Famille :** `parser-differential`, `defensive-validation`
+- **Contexte :** minification de documents HTML après rendu.
+- **Produit :** html-minifier 1.0.0 à 5.6.1 ; correctif 5.6.2. Variantes html-minifier-next et html-minifier-terser également signalées, sans correctif indiqué.
+- **Navigateurs :** Chrome 158.0.8127.88 selon la divulgation ; autres non confirmés.
+- **Identifiants :** CVE-2026-162106 / GHSA-xwg2-h89f-j6f4.
+- **Plateforme / source d'origine :** mainteneur j9t, GitHub Security Advisories ; CVE publiée le 29 décembre, indexation GHSA le 30 décembre 2026.
+- **Description non destructive :** perte de garanties structurelles lors du traitement des fragments de modèles par le minificateur ; distincte des quatre avis précédemment recensés. CVSS 3.1 : 6,1.
+- **Intérêt corpus :** vérifier avec des données inertes la conservation des frontières structurelles et du contenu textuel avant et après transformation.
+- **Statut :** `à intégrer` (test non exécuté).
+- **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
+
 ## Journal de mise à jour
+
+- **2026-12-30** — Ajout de CVE-2026-162106 / GHSA-xwg2-h89f-j6f4 : intégrité des frontières de modèles HTML Minifier, correctif 5.6.2 ; sources recoupées, test non exécuté.
 
 - **2026-12-30** — Ajout de CVE-2026-151341 (MediaWiki) : intégrité du rendu de coloration syntaxique ; sources primaires recoupées, régression inerte non exécutée.
 
