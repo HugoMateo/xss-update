@@ -28,6 +28,19 @@ source: URL
 
 
 
+## 2026-12-16 — MediaWiki : échappement du rendu de coloration syntaxique
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** restitution HTML issue d'une dépendance de coloration syntaxique.
+- **Produit :** MediaWiki SyntaxHighlight_GeSHi : branches 1.43, 1.45, 1.46 et 1.47 ; correctifs respectifs 1.43.14, 1.45.9, 1.46.5 et 1.47.1.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-151341.
+- **Plateforme / source d'origine :** Wikimedia Foundation (CNA), chercheur Klaas van Schelven (Bugsink).
+- **Description non destructive :** défaut d'échappement dans la génération HTML par une dépendance tierce ; publication du 16 décembre, réindexée le 29 décembre.
+- **Intérêt corpus :** vérifier avec des sentinelles inertes que les métadonnées de coloration restent des données et que les frontières des attributs HTML sont préservées.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=2026-151341 ; https://www.bugsink.com/blog/xss-on-wikipedia/ ; https://security-tracker.debian.org/tracker/CVE-2026-151341
+
 ## 2026-12-30 — HTML Minifier : intégrité des transformations
 
 Avis publiés le 22 décembre, CVE datées du 29 décembre et fiches GitHub actualisées le 30 décembre. Les variantes html-minifier-next et html-minifier-terser sont également signalées sans correctif dans les fiches consultées.
@@ -1825,6 +1838,8 @@ sources:
 ---
 
 ## Journal de mise à jour
+
+- **2026-12-30** — Ajout de CVE-2026-151341 (MediaWiki) : intégrité du rendu de coloration syntaxique ; sources primaires recoupées, régression inerte non exécutée.
 
 - **2026-12-30** — Ajout de CVE-2026-162107, CVE-2026-162109, CVE-2026-162111, CVE-2026-162112 : quatre contrôles défensifs de minification, regroupés par produit ; tests non exécutés.
 
