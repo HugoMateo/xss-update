@@ -28,6 +28,19 @@ source: URL
 
 
 
+## 2026-12-28 — OpenWrt LuCI : neutralité des métadonnées réseau dans les infobulles
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** affichage des métadonnées DHCP dans les vues du pare-feu.
+- **Produit :** LuCI luci-app-firewall jusqu'à 25.12.7 inclus ; correctif référencé par le CNA, version publiée non confirmée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-160829 / EUVD-2026-168786.
+- **Plateforme / source d'origine :** VulnCheck (CNA), 28 décembre 2026 ; Zachariah Mithani (AploSec), Shelly Jiang.
+- **Description non destructive :** défaut de neutralisation des métadonnées réseau lors du rendu des infobulles.
+- **Intérêt corpus :** vérifier avec des sentinelles textuelles inertes que les métadonnées restent du texte dans toutes les vues et que le rendu ne modifie pas la structure du document.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-160829 ; https://www.vulncheck.com/advisories/luci-luci-app-firewall-through-25.12.7-stored-xss-via-dhcp-host-name-tooltip ; https://www.tenable.com/cve/CVE-2026-160829
+
 ## 2026-12-09 — LibreNMS : cohérence de l'échappement des vues de supervision
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1890,6 +1903,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2026-12-31** — Ajout de CVE-2026-160829 (OpenWrt LuCI) : neutralité des métadonnées réseau ; CNA recoupé, correctif référencé mais non consulté directement, contrôle défensif non exécuté.
 
 - **2026-12-31** — Ajout dédupliqué de LibreNMS CVE-2026-161964 : cohérence de l'encodage entre vues de supervision ; publication primaire et indexation distinguées.
 
