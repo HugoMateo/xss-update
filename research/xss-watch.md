@@ -28,6 +28,19 @@ source: URL
 
 
 
+## 2026-12-16 — Baserow : intégrité du rendu Markdown
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** rendu des éléments textuels Markdown dans Application Builder.
+- **Produit :** Baserow 2.2.2 ; correctif 2.4.0 selon Fluid Attacks.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-14473 / GHSA-5929-pjv6-jq7r.
+- **Plateforme / source d'origine :** Fluid Attacks (CNA), Oscar Naveda et AI SAST Scanner ; divulgation le 16 décembre 2026.
+- **Description non destructive :** échappement insuffisant dans une transformation Markdown personnalisée ; le correctif rétablit l'encodage HTML du contenu textuel.
+- **Intérêt corpus :** vérifier avec des sentinelles inertes que le texte reste du texte après transformation Markdown et que la mise en forme légitime est conservée.
+- **Statut :** `à intégrer`
+- **Sources :** https://fluidattacks.com/advisories/thriller ; https://www.cve.org/cverecord?id=CVE-2026-14473 ; https://nvd.nist.gov/vuln/detail/cve-2026-14473
+
 ## 2026-12-04 — JupyterLab : validité de la confiance accordée au contenu HTML
 
 - **Famille :** `defensive-validation`, `dom-xss`
@@ -1864,6 +1877,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2026-12-31** — Rattrapage de CVE-2026-14473 / GHSA-5929-pjv6-jq7r (Baserow) : intégrité du rendu Markdown ; avis primaire recoupé, test non exécuté.
 
 - **2026-12-31** — Rattrapage de CVE-2026-156107 / GHSA-mrp8-89fh-4g5j (JupyterLab) : validité du consentement lié au contenu ; avis mainteneur recoupé, test défensif non exécuté.
 
