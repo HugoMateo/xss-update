@@ -28,6 +28,19 @@ source: URL
 
 
 
+## 2026-12-04 — JupyterLab : validité de la confiance accordée au contenu HTML
+
+- **Famille :** `defensive-validation`, `dom-xss`
+- **Contexte :** gestion du consentement dans une visionneuse HTML.
+- **Produit :** JupyterLab et @jupyterlab/htmlviewer 4.5.0 à 4.6.6, préversions 4.7.0-alpha.0 à beta.3 ; correctifs 4.6.7 et 4.7.0rc0. Notebook 7.5.0 à 7.6.5 et préversions 7.7.0a0 à b3 ; correctifs 7.6.6 et 7.7.0rc0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-156107 / GHSA-mrp8-89fh-4g5j / GHSA-fq7v-549w-4376.
+- **Plateforme / source d'origine :** avis mainteneur JupyterLab du 4 décembre ; Anthropic OSS Scanner et rexpository ; CVE publiée le 19 décembre par VulnCheck.
+- **Description non destructive :** décision de confiance insuffisamment liée à l'intégrité du contenu examiné. Le correctif révoque la confiance lorsque le contenu change.
+- **Intérêt corpus :** vérifier avec deux documents textuels inertes que le consentement est invalidé après modification du contenu et que l'isolation reste active en l'absence de nouveau consentement.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/jupyterlab/jupyterlab/security/advisories/GHSA-mrp8-89fh-4g5j ; https://www.cve.org/CVERecord?id=2026-156107 ; https://nvd.nist.gov/vuln/detail/CVE-2026-156107
+
 ## 2026-12-16 — MediaWiki : échappement du rendu de coloration syntaxique
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1851,6 +1864,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2026-12-31** — Rattrapage de CVE-2026-156107 / GHSA-mrp8-89fh-4g5j (JupyterLab) : validité du consentement lié au contenu ; avis mainteneur recoupé, test défensif non exécuté.
 
 - **2026-12-30** — Ajout de CVE-2026-162106 / GHSA-xwg2-h89f-j6f4 : intégrité des frontières de modèles HTML Minifier, correctif 5.6.2 ; sources recoupées, test non exécuté.
 
