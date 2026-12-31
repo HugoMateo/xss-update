@@ -28,6 +28,32 @@ source: URL
 
 
 
+## 2026-12-31 — SiYuan : intégrité du rendu des notifications
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** notifications du client associées aux documents.
+- **Produit :** SiYuan jusqu'à 3.9.1 inclus ; correctif annoncé 3.9.2, disponibilité non vérifiée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-163656 / GHSA-x92g-4j69-jgmv.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 31 décembre 2026, carfeii ; CVE attribuée par VulnCheck selon les index publics.
+- **Description non destructive :** séparation insuffisante entre données textuelles et balisage des notifications.
+- **Intérêt corpus :** vérifier avec des sentinelles inertes la neutralité du rendu des notifications et la cohérence des protections locales et distantes.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/siyuan-note/siyuan/security/advisories/GHSA-x92g-4j69-jgmv ; https://cvedato.com/cve/CVE-2026-163656
+
+## 2026-12-31 — SiYuan : séparation des documents importés et des blocs actifs
+
+- **Famille :** `stored-xss`, `defensive-validation`
+- **Contexte :** import et rendu de documents.
+- **Produit :** SiYuan jusqu'à 3.9.1 inclus ; correctif annoncé 3.9.2, disponibilité non vérifiée.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-163657 / GHSA-c9wf-6mrm-5j7p.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 31 décembre 2026, carfeii ; CVE attribuée par VulnCheck selon les index publics.
+- **Description non destructive :** distinction insuffisante entre contenu importé et composants actifs de l'éditeur.
+- **Intérêt corpus :** vérifier avec des documents inertes que l'import préserve la séparation entre données et composants privilégiés et ne confère pas de capacités actives inattendues.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/siyuan-note/siyuan/security/advisories/GHSA-c9wf-6mrm-5j7p ; https://cvedato.com/cve/CVE-2026-163657
+
 ## 2026-12-28 — OpenWrt LuCI : neutralité des métadonnées réseau dans les infobulles
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1903,6 +1929,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2026-12-31** — Ajout de deux avis SiYuan (CVE-2026-163656 et CVE-2026-163657) : notifications et séparation du contenu importé ; sources mainteneur recoupées avec les index CVE, registre officiel inaccessible directement, contrôles non exécutés.
 
 - **2026-12-31** — Ajout de CVE-2026-160829 (OpenWrt LuCI) : neutralité des métadonnées réseau ; CNA recoupé, correctif référencé mais non consulté directement, contrôle défensif non exécuté.
 
