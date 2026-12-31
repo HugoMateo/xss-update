@@ -28,6 +28,19 @@ source: URL
 
 
 
+## 2026-12-09 — LibreNMS : cohérence de l'échappement des vues de supervision
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** affichage des métadonnées de supervision réseau.
+- **Produit :** LibreNMS antérieur à 26.11.0 ; correctif 26.11.0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-161964 / GHSA-c6fm-453r-fqww.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 9 décembre 2026 ; Ranilo John Delos Angeles ; CVE publiée le 29 décembre.
+- **Description non destructive :** garanties d'encodage incohérentes entre les vues de détail et de liste.
+- **Intérêt corpus :** vérifier avec des données textuelles inertes que toutes les représentations d'une même métadonnée conservent les garanties d'échappement.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/advisories/GHSA-c6fm-453r-fqww ; https://www.cve.org/CVERecord?id=CVE-2026-161964 ; https://advisories.gitlab.com/composer/librenms/librenms/CVE-2026-161964/
+
 ## 2026-12-16 — Baserow : intégrité du rendu Markdown
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1877,6 +1890,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2026-12-31** — Ajout dédupliqué de LibreNMS CVE-2026-161964 : cohérence de l'encodage entre vues de supervision ; publication primaire et indexation distinguées.
 
 - **2026-12-31** — Rattrapage de CVE-2026-14473 / GHSA-5929-pjv6-jq7r (Baserow) : intégrité du rendu Markdown ; avis primaire recoupé, test non exécuté.
 
