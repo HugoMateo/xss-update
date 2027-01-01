@@ -28,6 +28,20 @@ source: URL
 
 
 
+## 2026-12-19 — JupyterLab / Notebook : intégrité du rendu des traductions
+
+- **Famille :** `dom-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** textes localisés des panneaux d'aide et d'erreur.
+- **Produit :** JupyterLab 3.0.0 à avant 4.6.7 ; Notebook 7.0.0 à avant 7.6.6 ; préversions 4.7.0 et 7.7.0 corrigées à rc0 selon le CNA.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-156094 / GHSA-w3jj-j4c7-fxhj (référencé par le CNA) ; EUVD-2026-161748.
+- **Plateforme / source d'origine :** VulnCheck (CNA), 19 décembre 2026 ; CVSS 4.0 : 8,5.
+- **Description non destructive :** séparation insuffisante entre textes localisés et balisage de l'interface.
+- **Intérêt corpus :** vérifier sur une version corrigée que des traductions fictives inertes restent textuelles et que la structure de l'interface demeure inchangée. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-156094 ; https://nvd.nist.gov/vuln/detail/cve-2026-156094 ; https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161748
+
+
 ## 2026-12-31 — SiYuan : intégrité du rendu des notifications
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1929,6 +1943,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-01** — Ajout de CVE-2026-156094 : intégrité du rendu des traductions JupyterLab / Notebook ; rattrapage du 19 décembre, sources CNA et NVD recoupées, tests non exécutés.
 
 - **2026-12-31** — Ajout de deux avis SiYuan (CVE-2026-163656 et CVE-2026-163657) : notifications et séparation du contenu importé ; sources mainteneur recoupées avec les index CVE, registre officiel inaccessible directement, contrôles non exécutés.
 
