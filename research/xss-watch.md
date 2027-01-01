@@ -26,6 +26,19 @@ source: URL
 
 ---
 
+## 2026-10-25 — Masterminds HTML5-PHP : intégrité de la sérialisation et du décodage
+
+- **Famille :** `contextual-escaping`, `defensive-validation`
+- **Contexte :** traitement et restitution de documents HTML non fiables.
+- **Produit :** masterminds/html5 jusqu'à 2.11.0 inclus ; correctif 2.12.0.
+- **Navigateurs :** non précisés.
+- **Identifiants :** GHSA-pj59-fvjc-74pp ; CVE-2026-144958 et CVE-2026-144959.
+- **Plateforme / source d'origine :** avis mainteneur GitHub du 25 octobre 2026, signalement de Zachariah Mithani (AploSec) ; fiches CVE publiées le 4 décembre 2026.
+- **Description non destructive :** défauts de préservation des données textuelles et des garanties d'encodage lors du traitement HTML.
+- **Intérêt corpus :** contrôles de régression sur des documents synthétiques inertes, vérifiant la stabilité structurelle et la conformité de l'encodage Unicode. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/Masterminds/html5-php/security/advisories/GHSA-pj59-fvjc-74pp ; https://www.tenable.com/cve/CVE-2026-144958 ; https://www.tenable.com/cve/CVE-2026-144959
+
 ## 2026-12-29 — Velociraptor : neutralité du rendu des journaux
 
 - **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
@@ -1971,6 +1984,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-01** — Rattrapage de GHSA-pj59-fvjc-74pp / CVE-2026-144958 et CVE-2026-144959 : intégrité du traitement HTML ; avis mainteneur recoupé, tests non exécutés.
 
 - **2027-01-01** — Ajout de CVE-2026-156984 (Velociraptor) : neutralité du rendu des journaux ; source CNA recoupée, contrôle défensif non exécuté.
 
