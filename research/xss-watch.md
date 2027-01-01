@@ -27,6 +27,20 @@ source: URL
 ---
 
 
+## 2026-12-06 — Microsoft Exchange OWA : isolation du rendu des messages
+
+- **Famille :** `defensive-validation`, `contextual-escaping`
+- **Contexte :** rendu des messages dans Outlook sur le web et couverture des protections du navigateur.
+- **Produit :** Exchange Server Subscription Edition ; Exchange 2016 et 2019 également signalés affectés et hors support. Mesure d'urgence, correctif permanent non confirmé dans l'avis consulté.
+- **Navigateurs :** Internet Explorer et Edge en mode IE non couverts par la mesure CSP selon Microsoft.
+- **Identifiants :** CVE-2026-145693.
+- **Plateforme / source d'origine :** Microsoft MSRC, 6 décembre 2026 ; Gregory Lesnewich (Proofpoint) ; CVSS 3.1 : 9,3.
+- **Description non destructive :** neutralisation insuffisante du contenu des messages dans le rendu web ; protection temporaire dépendante du navigateur.
+- **Intérêt corpus :** vérifier en environnement isolé, avec messages fictifs inertes, la séparation entre contenu et interface ainsi que la couverture des politiques de sécurité. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693 ; https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Zero-Day-XSS-Vulnerability-Found-within-Microsoft-Exchange-OWA.pdf
+
+
 
 ## 2026-12-19 — JupyterLab / Notebook : intégrité du rendu des traductions
 
@@ -1943,6 +1957,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-01** — Ajout de CVE-2026-145693 (Exchange OWA) : isolation du rendu des messages et couverture navigateur ; rattrapage, avis primaire recoupé, aucun test exécuté.
 
 - **2027-01-01** — Ajout de CVE-2026-156094 : intégrité du rendu des traductions JupyterLab / Notebook ; rattrapage du 19 décembre, sources CNA et NVD recoupées, tests non exécutés.
 
