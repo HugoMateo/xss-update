@@ -26,6 +26,20 @@ source: URL
 
 ---
 
+## 2026-12-29 — Velociraptor : neutralité du rendu des journaux
+
+- **Famille :** `stored-xss`, `contextual-escaping`, `defensive-validation`
+- **Contexte :** affichage web des journaux de diagnostic.
+- **Produit :** Rapid7 Velociraptor, versions antérieures à 0.77.6 ; correctif 0.77.6.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-156984 ; CWE-79, CWE-117.
+- **Plateforme / source d'origine :** Rapid7 (CNA), 29 décembre 2026 ; CVSS 3.1 : 9,6.
+- **Description non destructive :** neutralisation insuffisante des données journalisées lors de leur affichage HTML.
+- **Intérêt corpus :** vérifier avec des journaux synthétiques inertes que les données restent textuelles et que la structure de la vue demeure inchangée. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://www.cve.org/CVERecord?id=CVE-2026-156984 ; https://www.rapid7.com/db/vulnerabilities/cve-2026-156984/ ; https://nvd.nist.gov/vuln/detail/cve-2026-156984
+
+
 
 ## 2026-12-06 — Microsoft Exchange OWA : isolation du rendu des messages
 
@@ -1957,6 +1971,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-01** — Ajout de CVE-2026-156984 (Velociraptor) : neutralité du rendu des journaux ; source CNA recoupée, contrôle défensif non exécuté.
 
 - **2027-01-01** — Ajout de CVE-2026-145693 (Exchange OWA) : isolation du rendu des messages et couverture navigateur ; rattrapage, avis primaire recoupé, aucun test exécuté.
 
