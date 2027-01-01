@@ -26,6 +26,19 @@ source: URL
 
 ---
 
+## 2027-01-01 — Maigret : intégrité du rendu des paramètres persistants
+
+- **Famille :** `stored-xss`, `defensive-validation`
+- **Contexte :** affichage des paramètres enregistrés dans l'interface web.
+- **Produit :** Maigret, versions antérieures à 0.6.8 ; correctif 0.6.8.
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-163750 ; GHSA-4p67-cm7c-6qhj ; CWE-79.
+- **Plateforme / source d'origine :** VulnCheck (CNA), publication CVE du 1er janvier 2027 ; notes mainteneur du 31 décembre 2026.
+- **Description non destructive :** séparation insuffisante entre données persistantes et présentation HTML ; le correctif impose un rendu textuel.
+- **Intérêt corpus :** contrôle de régression avec des valeurs synthétiques inertes, vérifiant leur restitution textuelle après enregistrement et rechargement, ainsi que l'intégrité structurelle de l'interface. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/soxoj/maigret/releases/tag/v0.6.8 ; https://nvd.nist.gov/vuln/detail/CVE-2026-163750 ; https://github.com/advisories/GHSA-4p67-cm7c-6qhj
+
 ## 2026-10-25 — Masterminds HTML5-PHP : intégrité de la sérialisation et du décodage
 
 - **Famille :** `contextual-escaping`, `defensive-validation`
@@ -1984,6 +1997,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-02** — Ajout de Maigret (CVE-2026-163750 / GHSA-4p67-cm7c-6qhj), contrôle de régression du rendu textuel des paramètres persistants ; correctif confirmé par les notes mainteneur.
 
 - **2027-01-01** — Rattrapage de GHSA-pj59-fvjc-74pp / CVE-2026-144958 et CVE-2026-144959 : intégrité du traitement HTML ; avis mainteneur recoupé, tests non exécutés.
 
