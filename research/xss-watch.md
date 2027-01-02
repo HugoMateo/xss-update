@@ -26,6 +26,19 @@ source: URL
 
 ---
 
+## 2027-01-01 — JmalCloud et Cloud Commander : isolation des documents hébergés
+
+- **Famille :** `stored-xss`, `defensive-validation`
+- **Contexte :** restitution de documents hébergés par une interface de gestion de fichiers.
+- **Produit :** jmal-cloud-server avant 2.16.11 (correctif 2.16.11) ; Cloud Commander avant 19.25.3 (version corrective déclarée 19.25.3).
+- **Navigateurs :** non précisés.
+- **Identifiants :** CVE-2026-163926 ; GHSA-5pv5-pv6g-f82x ; CVE-2026-163938 ; CWE-79.
+- **Plateforme / source d'origine :** avis mainteneur JmalCloud et publications CVE VulnCheck du 1er janvier 2027 ; divulgation Cloud Commander datée du 11 décembre 2026 par le CNA.
+- **Description non destructive :** garanties insuffisantes d'isolation des documents hébergés vis-à-vis de l'interface applicative.
+- **Intérêt corpus :** contrôle de régression sur des documents synthétiques inertes, vérifiant la cohérence des politiques de restitution et la séparation des origines de confiance. Deux produits regroupés pour éviter la duplication du scénario défensif. Aucun test exécuté.
+- **Statut :** `à intégrer`
+- **Sources :** https://github.com/jamebal/jmal-cloud-server/security/advisories/GHSA-5pv5-pv6g-f82x ; https://osv.dev/vulnerability/CVE-2026-163926 ; https://github.com/coderaiser/cloudcmd/releases/tag/v19.25.3 ; https://app.opencve.io/cve/CVE-2026-163938
+
 ## 2027-01-01 — Maigret : intégrité du rendu des paramètres persistants
 
 - **Famille :** `stored-xss`, `defensive-validation`
@@ -1997,6 +2010,8 @@ sources:
 - **Sources :** https://github.com/advisories/GHSA-xwg2-h89f-j6f4 ; https://osv.dev/vulnerability/GHSA-xwg2-h89f-j6f4 ; https://advisories.gitlab.io/npm/html-minifier/CVE-2026-162106/
 
 ## Journal de mise à jour
+
+- **2027-01-02** — Ajout de CVE-2026-163926 / GHSA-5pv5-pv6g-f82x et CVE-2026-163938 : isolation des documents hébergés, scénario défensif commun, sources recoupées ; tests non exécutés.
 
 - **2027-01-02** — Ajout de Maigret (CVE-2026-163750 / GHSA-4p67-cm7c-6qhj), contrôle de régression du rendu textuel des paramètres persistants ; correctif confirmé par les notes mainteneur.
 
